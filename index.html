@@ -1063,11 +1063,12 @@ const ariaIdentity = ariaGetIdentity();
         headers: {
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({
-          messages: history
-        })
-      });
-
+body: JSON.stringify({
+  messages: history,
+  user_id: ariaIdentity.user_id,
+  conversation_id: ariaIdentity.conversation_id
+})
+});
       const data = await response.json();
 
       if (
