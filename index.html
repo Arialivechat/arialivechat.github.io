@@ -911,13 +911,12 @@ document.querySelectorAll("footer a").forEach(link => {
 
   const $ = id => root.querySelector("#" + id);
 
+const $ = id => root.querySelector("#" + id);
 
-const ariaIdentity = ariaGetIdentity();
-  const $ = id => root.querySelector("#" + id);
+const panel = $("aria-ai-panel");
+const messages = $("aria-ai-messages");
+const input = $("aria-ai-input");
 
-  const panel = $("aria-ai-panel");
-  const messages = $("aria-ai-messages");
-  const input = $("aria-ai-input");
   const send = $("aria-ai-send");
   const status = $("aria-ai-status");
 
