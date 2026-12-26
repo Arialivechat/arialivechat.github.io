@@ -908,7 +908,41 @@ document.querySelectorAll("footer a").forEach(link => {
 
   const API_URL =
     "https://aria-ai-engine.arialivechat.workers.dev/chat";
+// ARIA AI Visitor Memory Identity
+function ariaGetIdentity() {
+  let identity;
 
+  try {
+    identity = JSON.parse(
+      localStorage.getItem("aria_ai_identity") || "null"
+    );
+  } catch (e) {
+    identity = null;
+  }
+
+  if (
+    !identity ||
+    typeof identity.user_id !== "string" ||
+    typeof identity.conversation_id !== "string"
+  ) {
+    const makeId = () =>
+      "aria_" + crypto.randomUUID().replace(/-/g, "");
+
+    identity = {
+      user_id: makeId(),
+      conversation_id: makeId()
+    };
+
+    localStorage.setItem(
+      "aria_ai_identity",
+      JSON.stringify(identity)
+    );
+  }
+
+  return identity;
+}
+
+const ariaIdentity = ariaGetIdentity();
   const $ = id => root.querySelector("#" + id);
 
   const panel = $("aria-ai-panel");
