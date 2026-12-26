@@ -1445,7 +1445,7 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
       });
 
       history = history.slice(-10);
-      status.textContent = "متصل به ARIA AI ●";
+      status.textContent = "حافظه: " + (data.memory || "نامشخص");
 
     } catch(error) {
       waiting.textContent =
