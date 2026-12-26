@@ -1058,6 +1058,7 @@ const ariaIdentity = ariaGetIdentity();
     status.textContent = "در حال ارتباط با هوش مصنوعی...";
 
     try {
+      console.log("ARIA IDENTITY:", ariaIdentity);
       const response = await fetch(API_URL, {
         method: "POST",
         headers: {
@@ -1445,7 +1446,10 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
       });
 
       history = history.slice(-10);
-      status.textContent = "حافظه: " + (data.memory || "نامشخص");
+      status.textContent =
+  "شناسه کاربر: " + String(ariaIdentity.user_id) +
+  " | شناسه گفتگو: " + String(ariaIdentity.conversation_id) +
+  " | حافظه: " + (data.memory || "نامشخص");
 
     } catch(error) {
       waiting.textContent =
