@@ -1124,8 +1124,7 @@ conversation_id: identity.conversation_id
 
     } catch(error) {
       waiting.textContent =
-        "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
-
+  "خطا: " + (error.message || "خطای نامشخص");
       history = previousHistory;
 
       status.textContent = "خطا در اتصال";
