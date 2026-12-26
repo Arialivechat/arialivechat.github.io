@@ -1456,7 +1456,7 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
         "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
 
       history.pop();
-      status.textContent = "خطا در اتصال";
+      status.textContent = "خطا: " + error.message;
       console.error("ARIA AI:", error);
 
     } finally {
