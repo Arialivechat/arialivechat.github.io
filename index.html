@@ -1438,20 +1438,20 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
         content: data.response
       });
 
-      history = history.slice(-10);
-      status.textContent =
-  "شناسه کاربر: " + String(ariaIdentity.user_id) +
-  " | شناسه گفتگو: " + String(ariaIdentity.conversation_id) +
-  " | حافظه: " + (data.memory || "نامشخص");
+    history = history.slice(-10);
+
+status.textContent =
+  "حافظه: " + (data.memory || "نامشخص");
+
 } catch(error) {
-      waiting.textContent =
-        "خطا: " + (error.message || "خطای نامشخص");
+  waiting.textContent =
+    "خطا: " + (error.message || "خطای نامشخص");
 
-      history = previousHistory;
+  history = previousHistory;
 
-      status.textContent =
-        "خطا: " + (error.message || "نامشخص");
-
+  status.textContent =
+    "خطا: " + (error.message || "نامشخص");
+    }
       console.error("ARIA AI:", error);
     } finally {
       busy = false;
