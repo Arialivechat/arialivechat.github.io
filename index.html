@@ -1093,8 +1093,8 @@ if (
         },
 body: JSON.stringify({
   messages: history,
-  user_id: ariaIdentity.user_id,
-  conversation_id: ariaIdentity.conversation_id
+  user_id: identity.user_id,
+conversation_id: identity.conversation_id
 })
 });
       const data = await response.json();
