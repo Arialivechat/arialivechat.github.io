@@ -838,7 +838,7 @@ document.querySelectorAll("footer a").forEach(link => {
   border-top: 1px solid #34445c;
 }
 
-@media(max-width:480px) {
+@media (max-width: 480px) {
   #aria-ai-widget {
     right: 12px;
     bottom: 14px;
@@ -848,7 +848,7 @@ document.querySelectorAll("footer a").forEach(link => {
 
 <div id="aria-ai-widget">
 
-  <button id="aria-ai-launch" aria-label="باز کردن ARIA AI">
+  <button id="aria-ai-launch" type="button" aria-label="باز کردن ARIA AI">
     ✦
   </button>
 
@@ -859,7 +859,7 @@ document.querySelectorAll("footer a").forEach(link => {
         <strong>✦ ARIA AI</strong>
         <div id="aria-ai-status">دستیار هوشمند آریا</div>
       </div>
-      <button id="aria-ai-close" type="button">×</button>
+      <button id="aria-ai-close" type="button" aria-label="بستن">×</button>
     </header>
 
     <div id="aria-ai-quota">
@@ -876,7 +876,8 @@ document.querySelectorAll("footer a").forEach(link => {
     </div>
 
     <div class="aria-ai-input-area">
-      <input id="aria-ai-input"
+      <input
+        id="aria-ai-input"
         type="text"
         placeholder="پیامت رو بنویس..."
         autocomplete="off"
