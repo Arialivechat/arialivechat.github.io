@@ -1396,87 +1396,143 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
     panel.classList.remove("active");
   });
 
-  function addMessage(text, type) {
-    const div = document.createElement("div");
-    div.className = "aria-ai-v2-msg aria-ai-v2-" + type;
-    div.textContent = text;
-    messages.appendChild(div);
-    messages.scrollTop = messages.scrollHeight;
-    return div;
+  
+function addMessage(text, type) {
+  const div = document.createElement("div");
+  div.className = "aria-ai-v2-msg aria-ai-v2-" + type;
+  div.textContent = text;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+  return div;
+}
+
+/* ---------- ARIA AI MEMORY IDENTITY ---------- */
+function ariaGetIdentityV2() {
+  let identity;
+
+  try {
+    identity = JSON.parse(
+      localStorage.getItem("aria_ai_identity") || "null"
+    );
+  } catch (e) {
+    identity = null;
   }
 
-  $("aria-ai-v2-form").addEventListener("submit", async event => {
-    event.preventDefault();
+  if (
+    !identity ||
+    typeof identity.user_id !== "string" ||
+    typeof identity.conversation_id !== "string"
+  ) {
+    const makeId = () =>
+      "aria_" + crypto.randomUUID().replace(/-/g, "");
 
-    const text = input.value.trim();
-    if (!text || busy) return;
+    identity = {
+      user_id: makeId(),
+      conversation_id: makeId()
+    };
 
-    busy = true;
-    send.disabled = true;
-    input.disabled = true;
+    localStorage.setItem(
+      "aria_ai_identity",
+      JSON.stringify(identity)
+    );
+  }
 
-    addMessage(text, "user");
-    input.value = "";
+  return identity;
+}
 
-    history.push({role: "user", content: text});
+const ariaAiIdentityV2 = ariaGetIdentityV2();
+
+/* ---------- SEND MESSAGE ---------- */
+$("aria-ai-v2-form").addEventListener("submit", async event => {
+  event.preventDefault();
+
+  const text = input.value.trim();
+  if (!text || busy) return;
+
+  busy = true;
+  send.disabled = true;
+  input.disabled = true;
+
+  addMessage(text, "user");
+  input.value = "";
+
+  history.push({role: "user", content: text});
+  history = history.slice(-10);
+
+  const waiting = addMessage(
+    "ARIA در حال فکر کردن است... ✨",
+    "bot"
+  );
+
+  status.textContent = "در حال ارتباط با هوش مصنوعی...";
+
+  try {
+    const response = await fetch(API, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        messages: history,
+        user_id: ariaAiIdentityV2.user_id,
+        conversation_id: ariaAiIdentityV2.conversation_id
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok || !data.success || !data.response) {
+      throw new Error(data.error || "پاسخ دریافت نشد");
+    }
+
+    waiting.textContent = data.response;
+
+    history.push({
+      role: "assistant",
+      content: data.response
+    });
+
     history = history.slice(-10);
 
-    const waiting = addMessage("ARIA در حال فکر کردن است... ✨", "bot");
-    status.textContent = "در حال ارتباط با هوش مصنوعی...";
+    status.textContent =
+      "شناسه کاربر: " + ariaAiIdentityV2.user_id +
+      " | شناسه گفتگو: " + ariaAiIdentityV2.conversation_id +
+      " | حافظه: " + (data.memory || "نامشخص");
 
-    try {
-      const response = await fetch(API, {
-        method: "POST",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({messages: history})
-      });
+  } catch(error) {
+    waiting.textContent =
+      "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
 
-      const data = await response.json();
+    history.pop();
+    status.textContent = "خطا در اتصال";
+    console.error("ARIA AI:", error);
 
-      if (!response.ok || !data.success || !data.response) {
-        throw new Error(data.error || "پاسخ دریافت نشد");
-      }
-
-      waiting.textContent = data.response;
-
-      history.push({
-        role: "assistant",
-        content: data.response
-      });
-
-      history = history.slice(-10);
-      status.textContent = "حافظه: " + (data.memory || "نامشخص");
-
-    } catch(error) {
-      waiting.textContent =
-        "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
-
-      history.pop();
-      status.textContent = "خطا در اتصال";
-      console.error("ARIA AI:", error);
-
-    } finally {
-      busy = false;
-      send.disabled = false;
-      input.disabled = false;
-      input.focus();
-      messages.scrollTop = messages.scrollHeight;
-    }
-  });
-
-  status.textContent = "آماده گفتگو با ARIA AI";
-
-  /* ---------- OFFICIAL DOWNLOAD BUTTON ---------- */
-  if (!document.getElementById("aria-download-restore")) {
-    const btn = document.createElement("a");
-
-    btn.id = "aria-download-restore";
-    btn.href = "https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk";
-    btn.textContent = "⬇️ دانلود رسمی ARIA Chat";
-    btn.setAttribute("aria-label", "دانلود برنامه ARIA Chat");
-
-    document.body.appendChild(btn);
+  } finally {
+    busy = false;
+    send.disabled = false;
+    input.disabled = false;
+    input.focus();
+    messages.scrollTop = messages.scrollHeight;
   }
+});
+
+status.textContent = "آماده گفتگو با ARIA AI";
+
+/* ---------- OFFICIAL DOWNLOAD BUTTON ---------- */
+if (!document.getElementById("aria-download-restore")) {
+  const btn = document.createElement("a");
+
+  btn.id = "aria-download-restore";
+  btn.href =
+    "https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk";
+  btn.textContent = "⬇️ دانلود رسمی ARIA Chat";
+  btn.setAttribute(
+    "aria-label",
+    "دانلود برنامه ARIA Chat"
+  );
+
+  document.body.appendChild(btn);
+}
 
 })();
 </script>
