@@ -514,58 +514,72 @@ document.querySelectorAll("footer a").forEach(link => {
 <!-- ========== ARIA AI START ========== -->
 <style>
 #aria-ai-widget {
-  --ai:#16c5df;
-  --bg:#071525;
-  --panel:#10283d;
-  font-family:inherit;
-  direction:rtl;
-  position:relative;
-  z-index:9999;
+  --ai: #16c5df;
+  --bg: #071525;
+  --panel: #10283d;
+  font-family: inherit;
+  direction: rtl;
+  position: relative;
+  z-index: 9999;
 }
-#aria-ai-widget * {box-sizing:border-box}
+
+#aria-ai-widget * {
+  box-sizing: border-box;
+}
+
 #aria-ai-launch {
-  position:fixed;
-  bottom:22px;
-  left:18px;
-  border:1px solid #35cce9;
-  background:linear-gradient(135deg,#087eaa,#123b62);
-  color:white;
-  border-radius:40px;
-  padding:13px 20px;
-  font-size:15px;
-  font-weight:bold;
-  box-shadow:0 5px 25px #00bce555;
-  cursor:pointer;
+  position: fixed;
+  bottom: 22px;
+  left: 18px;
+  border: 1px solid #35cce9;
+  background: linear-gradient(135deg, #087eaa, #123b62);
+  color: white;
+  border-radius: 40px;
+  padding: 13px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 5px 25px #00bce555;
+  cursor: pointer;
 }
+
 #aria-ai-panel {
-  display:none;
-  position:fixed;
-  bottom:85px;
-  left:12px;
-  width:min(390px,calc(100vw - 24px));
-  height:min(570px,75vh);
-  background:var(--bg);
-  color:white;
-  border:1px solid #247a9b;
-  border-radius:22px;
-  overflow:hidden;
-  box-shadow:0 10px 45px #000a;
-  flex-direction:column;
+  display: none;
+  position: fixed;
+  bottom: 85px;
+  left: 12px;
+  width: min(390px, calc(100vw - 24px));
+  height: min(570px, 75vh);
+  background: var(--bg);
+  color: white;
+  border: 1px solid #247a9b;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 45px #000a;
+  flex-direction: column;
 }
-#aria-ai-panel.open {display:flex}
+
+#aria-ai-panel.open {
+  display: flex;
+}
+
 .aria-ai-head {
-  padding:15px;
-  background:linear-gradient(120deg,#07516d,#102b48);
-  display:flex;
-  align-items:center;
-  gap:10px;
+  padding: 15px;
+  background: linear-gradient(120deg, #07516d, #102b48);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
 }
+
 .aria-ai-logo {
-  width:42px;height:42px;
-  border-radius:14px;
-  display:grid;place-items:center;
-  background:#087eaa;
-  font-size:22px;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #087eaa;
+  font-size: 22px;
+  flex-shrink: 0;
 }
 .aria-ai-head-info {
   flex: 1;
