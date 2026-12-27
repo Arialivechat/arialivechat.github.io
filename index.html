@@ -907,7 +907,8 @@ document.querySelectorAll("footer a").forEach(link => {
   root.dataset.ready = "1";
 
   const API_URL =
-    "https://aria-ai-engine.arialivechat.workers.dev/chat";
+  "https://aria-ai-engine.arialivechat.workers.dev/chat";
+
 // ARIA AI Visitor Memory Identity
 function ariaGetIdentity() {
   let identity;
@@ -943,41 +944,42 @@ function ariaGetIdentity() {
 }
 
 const ariaIdentity = ariaGetIdentity();
-  const $ = id => root.querySelector("#" + id);
 
-  const panel = $("aria-ai-panel");
-  const messages = $("aria-ai-messages");
-  const input = $("aria-ai-input");
-  const send = $("aria-ai-send");
-  const status = $("aria-ai-status");
+const $ = id => root.querySelector("#" + id);
 
-  const msgCount = $("aria-ai-msg-count");
-  const imgCount = $("aria-ai-img-count");
+const panel = $("aria-ai-panel");
+const messages = $("aria-ai-messages");
+const input = $("aria-ai-input");
+const send = $("aria-ai-send");
+const status = $("aria-ai-status");
 
-  const today = new Date().toLocaleDateString("en-CA");
+const msgCount = $("aria-ai-msg-count");
+const imgCount = $("aria-ai-img-count");
 
-  let quota;
+const today = new Date().toLocaleDateString("en-CA");
 
-  try {
-    quota = JSON.parse(
-      localStorage.getItem("aria_ai_quota") || "null"
-    );
-  } catch(e) {
-    quota = null;
-  }
+let quota;
 
-  if (
-    !quota ||
-    quota.date !== today ||
-    !Number.isFinite(quota.messages) ||
-    !Number.isFinite(quota.images)
-  ) {
-    quota = {
-      date: today,
-      messages: 20,
-      images: 2
-    };
-  }
+try {
+  quota = JSON.parse(
+    localStorage.getItem("aria_ai_quota") || "null"
+  );
+} catch (e) {
+  quota = null;
+}
+
+if (
+  !quota ||
+  quota.date !== today ||
+  !Number.isFinite(quota.messages) ||
+  !Number.isFinite(quota.images)
+) {
+  quota = {
+    date: today,
+    messages: 20,
+    images: 2
+  };
+}
 
  let history = [];
 let busy = false;
