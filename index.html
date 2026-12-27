@@ -1313,22 +1313,24 @@ footer a[href*="github.io"] {
   box-shadow: 0 5px 25px #168cff66;
 }
 
-/* ---------- FOOTER ONLY ---------- */
+
+<!-- ---------- FOOTER ONLY ---------- -->
+<style>
 footer a[href*="github.com"]:not([href*="/releases/download/"]) {
-  display: none !important;
+  display:none !important;
 }
 
 @media(max-width:480px) {
   #aria-download-restore {
-    left: 12px;
-    bottom: 15px;
-    padding: 12px 14px;
-    font-size: 12px;
+    left:12px;
+    bottom:15px;
+    padding:12px 14px;
+    font-size:12px;
   }
 
   #aria-ai-v2 {
-    right: 12px;
-    bottom: 15px;
+    right:12px;
+    bottom:15px;
   }
 }
 </style>
@@ -1337,24 +1339,32 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
 (function() {
   "use strict";
 
-  /* حذف فقط نسخه‌های قدیمی دستیار */
+  /* ---------- REMOVE OLD AI WIDGETS ---------- */
   document.getElementById("aria-live-ai")?.remove();
   document.getElementById("aria-ai-v2")?.remove();
 
-  /* ساخت دستیار جدید */
+  /* ---------- CREATE ARIA AI ---------- */
   const root = document.createElement("div");
   root.id = "aria-ai-v2";
 
   root.innerHTML = `
-    <button id="aria-ai-v2-btn" aria-label="باز کردن ARIA AI">✦</button>
+    <button
+      id="aria-ai-v2-btn"
+      type="button"
+      aria-label="باز کردن ARIA AI">✦</button>
 
     <section id="aria-ai-v2-window">
+
       <header id="aria-ai-v2-header">
         <div>
           <strong>✦ ARIA AI</strong>
           <div id="aria-ai-v2-status">دستیار هوشمند آریا</div>
         </div>
-        <button id="aria-ai-v2-close" type="button" aria-label="بستن">×</button>
+
+        <button
+          id="aria-ai-v2-close"
+          type="button"
+          aria-label="بستن">×</button>
       </header>
 
       <div id="aria-ai-v2-messages">
@@ -1365,36 +1375,52 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
       </div>
 
       <form id="aria-ai-v2-form">
-        <textarea id="aria-ai-v2-input"
+        <textarea
+          id="aria-ai-v2-input"
           placeholder="پیامت را بنویس..."
-          maxlength="4000"></textarea>
-        <button id="aria-ai-v2-send" type="submit">➤</button>
+          maxlength="4000"
+          required></textarea>
+
+        <button
+          id="aria-ai-v2-send"
+          type="submit"
+          aria-label="ارسال پیام">➤</button>
       </form>
+
     </section>
   `;
 
   document.body.appendChild(root);
 
   const $ = id => document.getElementById(id);
+
   const panel = $("aria-ai-v2-window");
   const messages = $("aria-ai-v2-messages");
   const input = $("aria-ai-v2-input");
   const send = $("aria-ai-v2-send");
   const status = $("aria-ai-v2-status");
 
-  const API = "https://aria-ai-engine.arialivechat.workers.dev/chat";
+  const API =
+    "https://aria-ai-engine.arialivechat.workers.dev/chat";
 
   let history = [];
   let busy = false;
 
+  /* ---------- OPEN AI ---------- */
   $("aria-ai-v2-btn").addEventListener("click", () => {
     panel.classList.toggle("active");
-    if (panel.classList.contains("active")) input.focus();
+
+    if (panel.classList.contains("active")) {
+      input.focus();
+    }
   });
 
+  /* ---------- CLOSE AI ---------- */
   $("aria-ai-v2-close").addEventListener("click", () => {
     panel.classList.remove("active");
   });
+</script>
+
 
   
 function addMessage(text, type) {
