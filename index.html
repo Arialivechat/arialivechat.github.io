@@ -770,12 +770,12 @@ document.querySelectorAll("footer a").forEach(link => {
 }
 
 .aria-ai-user {
-  align-self: flex-start;
+  align-self: flex-end;
   background: #24558b;
 }
 
 .aria-ai-bot {
-  align-self: flex-end;
+  align-self: flex-start;
   background: #293b52;
 }
 
@@ -784,6 +784,7 @@ document.querySelectorAll("footer a").forEach(link => {
   gap: 7px;
   padding: 10px;
   border-top: 1px solid #34445c;
+  flex-shrink: 0;
 }
 
 #aria-ai-input {
@@ -796,11 +797,12 @@ document.querySelectorAll("footer a").forEach(link => {
   color: white;
   border: 1px solid #40516a;
   outline: none;
-  font: 13px Tahoma;
+  font: 13px Tahoma, Arial, sans-serif;
 }
 
 #aria-ai-send {
   width: 48px;
+  flex-shrink: 0;
   border: 0;
   border-radius: 12px;
   color: white;
@@ -811,12 +813,14 @@ document.querySelectorAll("footer a").forEach(link => {
 
 #aria-ai-send:disabled {
   opacity: .5;
+  cursor: not-allowed;
 }
 
 .aria-ai-tools {
   display: flex;
   gap: 8px;
   padding: 0 10px 10px;
+  flex-shrink: 0;
 }
 
 .aria-ai-tools button {
@@ -826,7 +830,7 @@ document.querySelectorAll("footer a").forEach(link => {
   background: #202d40;
   color: white;
   padding: 9px 5px;
-  font: 11px Tahoma;
+  font: 11px Tahoma, Arial, sans-serif;
   cursor: pointer;
 }
 
