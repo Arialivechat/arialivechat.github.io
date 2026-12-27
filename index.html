@@ -1043,60 +1043,61 @@ const ariaIdentity = ariaGetIdentity();
 
     const previousHistory = history.slice();
 
-    history.push({
-      role: "user",
-      content: text
-    });
-
-    history = history.slice(-10);
-
-    const waiting = addMessage(
-      "ARIA در حال فکر کردن است... ✨",
-      "bot"
-    );
-
-    status.textContent = "در حال ارتباط با هوش مصنوعی...";
-
-    try {
-      const response = await fetch(API_URL, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-body: JSON.stringify({
-  messages: history,
-  user_id: ariaIdentity.user_id,
-  conversation_id: ariaIdentity.conversation_id
-})
+history.push({
+  role: "user",
+  content: text
 });
-      const data = await response.json();
 
-      if (
-        !response.ok ||
-        !data.success ||
-        typeof data.response !== "string" ||
-        !data.response.trim()
-      ) {
-        throw new Error(data.error || "پاسخ دریافت نشد");
-      }
+history = history.slice(-10);
 
-      waiting.textContent = data.response;
+const waiting = addMessage(
+  "ARIA در حال فکر کردن است... ✨",
+  "bot"
+);
 
-      history.push({
-        role: "assistant",
-        content: data.response
-      });
+status.textContent = "در حال ارتباط با هوش مصنوعی...";
 
-      history = history.slice(-10);
+try {
+  const response = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      messages: history,
+      user_id: ariaIdentity.user_id,
+      conversation_id: ariaIdentity.conversation_id
+    })
+  });
 
-      quota.messages--;
-      saveQuota();
+  const data = await response.json();
 
-      status.textContent = "متصل به ARIA AI ●";
+  if (
+    !response.ok ||
+    !data.success ||
+    typeof data.response !== "string" ||
+    !data.response.trim()
+  ) {
+    throw new Error(data.error || "پاسخ دریافت نشد");
+  }
 
-    } catch(error) {
-      waiting.textContent =
-        "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
+  waiting.textContent = data.response;
+
+  history.push({
+    role: "assistant",
+    content: data.response
+  });
+
+  history = history.slice(-10);
+
+  quota.messages--;
+  saveQuota();
+
+  status.textContent = "متصل به ARIA AI ●";
+
+} catch (error) {
+  waiting.textContent =
+    "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
 
       history = previousHistory;
 
