@@ -908,13 +908,46 @@ document.querySelectorAll("footer a").forEach(link => {
 
   const API_URL =
     "https://aria-ai-engine.arialivechat.workers.dev/chat";
+// ARIA AI Visitor Memory Identity
+function ariaGetIdentity() {
+  let identity;
 
+  try {
+    identity = JSON.parse(
+      localStorage.getItem("aria_ai_identity") || "null"
+    );
+  } catch (e) {
+    identity = null;
+  }
+
+  if (
+    !identity ||
+    typeof identity.user_id !== "string" ||
+    typeof identity.conversation_id !== "string"
+  ) {
+    const makeId = () =>
+      "aria_" + crypto.randomUUID().replace(/-/g, "");
+
+    identity = {
+      user_id: makeId(),
+      conversation_id: makeId()
+    };
+
+    localStorage.setItem(
+      "aria_ai_identity",
+      JSON.stringify(identity)
+    );
+  }
+
+  return identity;
+}
+
+const ariaIdentity = ariaGetIdentity();
   const $ = id => root.querySelector("#" + id);
 
   const panel = $("aria-ai-panel");
   const messages = $("aria-ai-messages");
   const input = $("aria-ai-input");
-
   const send = $("aria-ai-send");
   const status = $("aria-ai-status");
 
@@ -992,34 +1025,7 @@ document.querySelectorAll("footer a").forEach(link => {
     const text = input.value.trim();
 
     if (!text || busy) return;
-let identity;
 
-try {
-  identity = JSON.parse(
-    localStorage.getItem("aria_ai_identity") || "null"
-  );
-} catch (e) {
-  identity = null;
-}
-
-if (
-  !identity ||
-  typeof identity.user_id !== "string" ||
-  typeof identity.conversation_id !== "string"
-) {
-  const makeId = () =>
-    "aria_" + crypto.randomUUID().replace(/-/g, "");
-
-  identity = {
-    user_id: makeId(),
-    conversation_id: makeId()
-  };
-
-  localStorage.setItem(
-    "aria_ai_identity",
-    JSON.stringify(identity)
-  );
-}
     if (quota.messages <= 0) {
       addMessage(
         "سهمیه پیام امروزت تمام شده است. فردا دوباره شارژ می‌شود. ❤️",
@@ -1052,7 +1058,7 @@ if (
     status.textContent = "در حال ارتباط با هوش مصنوعی...";
 
     try {
-      console.log("ARIA IDENTITY:", identity);
+      console.log("ARIA IDENTITY:", ariaIdentity);
       const response = await fetch(API_URL, {
         method: "POST",
         headers: {
@@ -1060,8 +1066,8 @@ if (
         },
 body: JSON.stringify({
   messages: history,
-  user_id: identity.user_id,
-conversation_id: identity.conversation_id
+  user_id: ariaIdentity.user_id,
+  conversation_id: ariaIdentity.conversation_id
 })
 });
       const data = await response.json();
@@ -1091,7 +1097,8 @@ conversation_id: identity.conversation_id
 
     } catch(error) {
       waiting.textContent =
-  "خطا: " + (error.message || "خطای نامشخص");
+        "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
+
       history = previousHistory;
 
       status.textContent = "خطا در اتصال";
@@ -1438,21 +1445,20 @@ footer a[href*="github.com"]:not([href*="/releases/download/"]) {
         content: data.response
       });
 
-    history = history.slice(-10);
+      history = history.slice(-10);
+      status.textContent =
+  "شناسه کاربر: " + String(ariaIdentity.user_id) +
+  " | شناسه گفتگو: " + String(ariaIdentity.conversation_id) +
+  " | حافظه: " + (data.memory || "نامشخص");
 
-status.textContent =
-  "حافظه: " + (data.memory || "نامشخص");
+    } catch(error) {
+      waiting.textContent =
+        "ارتباط با هوش مصنوعی برقرار نشد. لطفاً دوباره تلاش کن.";
 
-} catch(error) {
-  waiting.textContent =
-    "خطا: " + (error.message || "خطای نامشخص");
-
-  history = previousHistory;
-
-  status.textContent =
-    "خطا: " + (error.message || "نامشخص");
-    }
+      history.pop();
+      status.textContent = "خطا: " + error.message;
       console.error("ARIA AI:", error);
+
     } finally {
       busy = false;
       send.disabled = false;
