@@ -1154,6 +1154,11 @@ body: JSON.stringify({
 /* مخفی‌کردن فقط لینک GitHub در فوتر؛
    لینک دانلود APK دست‌نخورده باقی می‌ماند. */
 
+<footer>
+  <a href="https://github.com/..." >...</a>
+</footer>
+
+<style>
 footer a[href*="github.com"]:not([href*="/releases/download/"]),
 footer a[href*="github.io"] {
   display: none !important;
@@ -1183,7 +1188,7 @@ footer a[href*="github.io"] {
   color: white;
   font-size: 29px;
   cursor: pointer;
-  background: linear-gradient(135deg,#00d9ff,#654cff);
+  background: linear-gradient(135deg, #00d9ff, #654cff);
   box-shadow: 0 5px 25px #397cff88;
 }
 
@@ -1192,8 +1197,8 @@ footer a[href*="github.io"] {
   position: absolute;
   right: 0;
   bottom: 76px;
-  width: min(370px,calc(100vw - 40px));
-  height: min(530px,70vh);
+  width: min(370px, calc(100vw - 40px));
+  height: min(530px, 70vh);
   background: #101c30;
   color: white;
   border: 1px solid #31516c;
@@ -1201,6 +1206,7 @@ footer a[href*="github.io"] {
   overflow: hidden;
   box-shadow: 0 12px 45px #0009;
 }
+</style>
 
 #aria-ai-v2-window.active {
   display: flex;
