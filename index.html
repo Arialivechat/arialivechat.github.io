@@ -1100,52 +1100,52 @@ body: JSON.stringify({
 
       history = previousHistory;
 
-      status.textContent = "خطا در اتصال";
+status.textContent = "خطا در اتصال";
 
-      console.error("ARIA AI:", error);
+console.error("ARIA AI:", error);
 
-    } finally {
-      busy = false;
-      send.disabled = false;
-      input.disabled = false;
-      input.focus();
-      messages.scrollTop = messages.scrollHeight;
-    }
+} finally {
+  busy = false;
+  send.disabled = false;
+  input.disabled = false;
+  input.focus();
+  messages.scrollTop = messages.scrollHeight;
+}
+}
+
+send.addEventListener("click", sendMessage);
+
+input.addEventListener("keydown", function(event) {
+  if (event.key === "Enter" && !event.shiftKey) {
+    event.preventDefault();
+    sendMessage();
   }
+});
 
-  send.addEventListener("click", sendMessage);
-
-  input.addEventListener("keydown", function(event) {
-    if (event.key === "Enter") {
-      event.preventDefault();
-      sendMessage();
-    }
-  });
-
-  $("aria-ai-image").addEventListener("click", function() {
-    if (quota.images <= 0) {
-      addMessage(
-        "سهمیه ساخت تصویر امروزت تمام شده است. ❤️",
-        "bot"
-      );
-      return;
-    }
-
+$("aria-ai-image").addEventListener("click", function() {
+  if (quota.images <= 0) {
     addMessage(
-      "سرویس تولید تصویر هنوز به موتور ساخت تصویر متصل نشده است. به‌زودی فعال می‌شود. ❤️",
+      "سهمیه ساخت تصویر امروزت تمام شده است. ❤️",
       "bot"
     );
-  });
+    return;
+  }
 
-  $("aria-ai-download").addEventListener("click", function() {
-    window.open(
-      "https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk",
-      "_blank",
-      "noopener,noreferrer"
-    );
-  });
+  addMessage(
+    "سرویس تولید تصویر هنوز به موتور ساخت تصویر متصل نشده است. به‌زودی فعال می‌شود. ❤️",
+    "bot"
+  );
+});
 
-  status.textContent = "آماده گفتگو با ARIA AI";
+$("aria-ai-download").addEventListener("click", function() {
+  window.open(
+    "https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk",
+    "_blank",
+    "noopener,noreferrer"
+  );
+});
+
+status.textContent = "آماده گفتگو با ARIA AI";
 
 })();
 </script>
