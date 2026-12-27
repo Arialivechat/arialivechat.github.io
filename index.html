@@ -979,67 +979,67 @@ const ariaIdentity = ariaGetIdentity();
     };
   }
 
-  let history = [];
-  let busy = false;
+ let history = [];
+let busy = false;
 
-  function saveQuota() {
-    try {
-      localStorage.setItem(
-        "aria_ai_quota",
-        JSON.stringify(quota)
-      );
-    } catch(e) {
-      console.warn("ARIA AI quota storage error:", e);
-    }
-
-    msgCount.textContent = quota.messages;
-    imgCount.textContent = quota.images;
+function saveQuota() {
+  try {
+    localStorage.setItem(
+      "aria_ai_quota",
+      JSON.stringify(quota)
+    );
+  } catch (e) {
+    console.warn("ARIA AI quota storage error:", e);
   }
 
-  saveQuota();
+  msgCount.textContent = quota.messages;
+  imgCount.textContent = quota.images;
+}
 
-  function addMessage(text, type) {
-    const div = document.createElement("div");
-    div.className = "aria-ai-msg aria-ai-" + type;
-    div.textContent = text;
+saveQuota();
 
-    messages.appendChild(div);
-    messages.scrollTop = messages.scrollHeight;
+function addMessage(text, type) {
+  const div = document.createElement("div");
+  div.className = "aria-ai-msg aria-ai-" + type;
+  div.textContent = text;
 
-    return div;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+
+  return div;
+}
+
+$("aria-ai-launch").addEventListener("click", function() {
+  panel.classList.toggle("open");
+
+  if (panel.classList.contains("open")) {
+    input.focus();
+  }
+});
+
+$("aria-ai-close").addEventListener("click", function() {
+  panel.classList.remove("open");
+});
+
+async function sendMessage() {
+  const text = input.value.trim();
+
+  if (!text || busy) return;
+
+  if (quota.messages <= 0) {
+    addMessage(
+      "سهمیه پیام امروزت تمام شده است. فردا دوباره شارژ می‌شود. ❤️",
+      "bot"
+    );
+    return;
   }
 
-  $("aria-ai-launch").addEventListener("click", function() {
-    panel.classList.toggle("open");
+  busy = true;
+  send.disabled = true;
+  input.disabled = true;
 
-    if (panel.classList.contains("open")) {
-      input.focus();
-    }
-  });
-
-  $("aria-ai-close").addEventListener("click", function() {
-    panel.classList.remove("open");
-  });
-
-  async function sendMessage() {
-    const text = input.value.trim();
-
-    if (!text || busy) return;
-
-    if (quota.messages <= 0) {
-      addMessage(
-        "سهمیه پیام امروزت تمام شده است. فردا دوباره شارژ می‌شود. ❤️",
-        "bot"
-      );
-      return;
-    }
-
-    busy = true;
-    send.disabled = true;
-    input.disabled = true;
-
-    addMessage(text, "user");
-    input.value = "";
+  addMessage(text, "user");
+  input.value = "";
 
     const previousHistory = history.slice();
 
