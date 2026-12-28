@@ -903,7 +903,14 @@ const input = $("aria-ai-input");
 const sendButton = $("aria-ai-send");
 const imageButton = $("aria-ai-image");
 const statusBox = $("aria-ai-status");
-
+/* عناصر انتخاب و ویرایش عکس */
+const fileInput = $("aria-ai-file");
+const attachButton = $("aria-ai-attach");
+const editButton = $("aria-ai-edit");
+const editRemove = $("aria-ai-edit-remove");
+const editPreview = $("aria-ai-edit-preview");
+const editThumb = $("aria-ai-edit-thumb");
+const editName = $("aria-ai-edit-name");
 if (!launcher || !windowBox || !messagesBox || !input) {
   console.error("ARIA AI: عناصر صفحه پیدا نشدند.");
   return;
