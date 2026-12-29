@@ -1,0 +1,1580 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta name="google-site-verification" content="iA36r8L3bhAvIYZ1I0Y-nFDDvE_23ho0as0Erw92xbM" />
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="ARIA Chat؛ پیام‌رسانی سریع، ساده و نزدیک‌تر از همیشه. دانلود رسمی اندروید.">
+  <meta property="og:title" content="ARIA CHAT | ارتباط، فراتر از فاصله">
+  <meta property="og:description" content="با آریا چت، فاصله‌ها کوتاه‌تر می‌شوند.">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Arialivechat/arialivechat.github.io/main/aria-logo.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/Arialivechat/arialivechat.github.io/main/aria-logo.png"><meta property="og:image" content="https://raw.githubusercontent.com/Arialivechat/arialivechat.github.io/main/aria-logo.png">
+  <title>ARIA CHAT | ارتباط، فراتر از فاصله</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111f;--bg2:#0b1b2d;--panel:rgba(15,35,55,.78);--panel2:#10263b;--text:#eff8ff;--muted:#a9bfd0;--accent:#25d8e8;--accent2:#438bff;--line:rgba(160,205,230,.15);--shadow:0 24px 70px rgba(0,0,0,.32)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 85% 5%,rgba(24,128,171,.2),transparent 35%),radial-gradient(ellipse at 10% 40%,rgba(66,83,194,.13),transparent 35%),var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,Arial,sans-serif;line-height:1.8;overflow-x:hidden}
+    body.light{--bg:#edf5fa;--bg2:#dcebf5;--panel:rgba(255,255,255,.82);--panel2:#fff;--text:#102538;--muted:#536d80;--line:rgba(20,60,90,.15);--shadow:0 24px 60px rgba(30,70,100,.13);background:radial-gradient(ellipse at 85% 5%,rgba(24,180,200,.12),transparent 35%),var(--bg)}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.container{width:min(1160px,92%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(5,15,27,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}body.light .topbar{background:rgba(240,248,252,.88)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1.5px;font-size:20px}.brand-logo{width:43px;height:43px;object-fit:contain;border-radius:13px;filter:drop-shadow(0 5px 14px rgba(37,216,232,.25))}.brand-fallback{display:none;width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06121e;place-items:center;font-size:24px;font-weight:900}
+       .navlinks{display:flex;align-items:center;gap:23px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}.navtools{display:flex;align-items:center;gap:8px}.tool,.menu-btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:8px 11px}.tool{font-size:13px}.menu-btn{display:none;font-size:20px}
+    .hero{position:relative;padding:88px 0 70px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:50px;min-height:590px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border:1px solid rgba(37,216,232,.3);border-radius:30px;color:var(--accent);background:rgba(37,216,232,.07);font-size:13px}.pulse{width:8px;height:8px;background:#31e6a0;border-radius:50%;box-shadow:0 0 0 5px rgba(49,230,160,.12)}
+    h1{font-size:clamp(38px,5vw,66px);line-height:1.25;margin:22px 0 18px;font-weight:900;letter-spacing:-1.5px}.gradient{background:linear-gradient(90deg,var(--accent),#77aaff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:590px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:14px;font-weight:800;border:1px solid transparent;transition:.25s}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(120deg,var(--accent),#55a9ff);color:#061522;box-shadow:0 12px 30px rgba(37,216,232,.2)}.secondary{border-color:var(--line);background:var(--panel);color:var(--text)}.micro{margin-top:17px;color:var(--muted);font-size:12px}
+    .visual{position:relative;display:grid;place-items:center;min-height:420px}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:linear-gradient(135deg,rgba(37,216,232,.22),rgba(67,112,255,.08));filter:blur(2px);box-shadow:0 0 100px rgba(37,216,232,.13)}.phone{position:relative;width:260px;padding:13px;border-radius:34px;background:linear-gradient(145deg,#203e57,#081522);border:1px solid rgba(185,230,255,.28);box-shadow:0 35px 90px rgba(0,0,0,.5);transform:rotate(-5deg);animation:float 5s ease-in-out infinite}.phone-screen{min-height:410px;border-radius:24px;background:linear-gradient(160deg,#102b40,#071522);padding:17px 13px;overflow:hidden}.phone-head{display:flex;align-items:center;gap:9px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:13px}.phone-head img{width:35px;height:35px;object-fit:contain;border-radius:10px}.phone-head b{font-size:13px}.phone-head small{display:block;color:#86a6b9;font-size:10px}.chat-label{text-align:center;color:#7895a9;font-size:10px;margin:16px}.bubble{max-width:85%;padding:9px 11px;border-radius:14px;margin:9px 0;font-size:11px;line-height:1.7;background:#1a3b54;color:#eafaff}.bubble.me{margin-right:auto;background:linear-gradient(120deg,#087e9d,#276bc0)}.fake-input{margin-top:95px;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:8px 12px;color:#7995a9;font-size:10px}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-13px) rotate(-3deg)}}.floating-tag{position:absolute;padding:10px 15px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(15px);border-radius:14px;box-shadow:var(--shadow);font-size:12px}.tag-one{top:55px;right:2%}.tag-two{bottom:55px;left:0}
+    section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{margin-bottom:10px}.section-head h2{font-size:clamp(27px,3vw,39px);line-height:1.35;margin:8px 0 10px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:21px;padding:23px;box-shadow:var(--shadow);transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(37,216,232,.35)}.iconbox{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:rgba(37,216,232,.1);font-size:23px;margin-bottom:13px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.room{padding:20px;border-radius:18px;background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);text-align:center}.room span{font-size:28px}.room b{display:block;margin-top:8px}
+    .download-wrap{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.download-card{padding:30px;border-radius:26px;background:linear-gradient(145deg,rgba(27,107,139,.25),var(--panel));border:1px solid rgba(37,216,232,.25);box-shadow:var(--shadow)}.download-card h3{font-size:25px;margin:0 0 8px}.version{color:var(--accent);font-weight:800}.specs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.specs span{font-size:12px;color:var(--muted);padding:6px 10px;border:1px solid var(--line);border-radius:20px}.steps{display:grid;gap:13px}.step{display:flex;gap:13px;align-items:flex-start}.num{flex:0 0 32px;height:32px;border-radius:10px;display:grid;place-items:center;background:rgba(37,216,232,.12);color:var(--accent);font-weight:900}.step p{margin:0;color:var(--muted);font-size:14px}.step b{color:var(--text)}
+    .webbox{padding:35px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(120deg,rgba(50,91,180,.16),var(--panel));display:flex;justify-content:space-between;align-items:center;gap:20px}.webbox h3{margin:0 0 5px;font-size:23px}.webbox p{margin:0;color:var(--muted)}
+    .faq{max-width:850px;margin:auto;display:grid;gap:11px}details{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px 19px}summary{cursor:pointer;font-weight:700}details p{color:var(--muted);font-size:14px;margin:12px 0 0}
+    .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.news-card{padding:20px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}.news-card small{color:var(--accent)}.news-card h3{margin:7px 0;font-size:17px}.news-card p{color:var(--muted);font-size:13px;margin:0}
+    footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--accent)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8fbff;color:#092031;padding:11px 18px;border-radius:12px;z-index:50;box-shadow:var(--shadow);transition:.25s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+      [dir="ltr"] .hero,[dir="ltr"] .download-wrap{direction:ltr}[dir="ltr"] .phone{transform:rotate(5deg)}[dir="ltr"] .phone{animation-name:floatL}[dir="ltr"] .bubble.me{margin-left:auto;margin-right:0}[dir="ltr"] .tag-one{right:auto;left:2%}[dir="ltr"] .tag-two{left:auto;right:0}
+    @keyframes floatL{0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(-13px) rotate(3deg)}}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;right:4%;left:4%;padding:17px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch;gap:10px}.navlinks.open{display:flex}.navlinks a{padding:7px}.menu-btn{display:block}.hero{grid-template-columns:1fr;text-align:center;padding-top:55px;gap:15px}.hero p{margin-inline:auto}.actions{justify-content:center}.visual{min-height:440px}.grid{grid-template-columns:repeat(2,1fr)}.rooms{grid-template-columns:repeat(2,1fr)}.download-wrap{grid-template-columns:1fr}.news-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.nav{height:68px}.brand{font-size:17px}.brand-logo,.brand-fallback{width:38px;height:38px}.navtools{gap:5px}.tool{padding:7px 8px;font-size:11px}.navlinks{top:68px}.hero{padding:48px 0 30px;min-height:auto}h1{font-size:39px}.hero p{font-size:15px}.visual{min-height:390px}.phone{width:235px}.phone-screen{min-height:370px}.orb{width:280px;height:280px}.tag-one{top:35px}.tag-two{bottom:35px}section{padding:55px 0}.grid,.news-grid{grid-template-columns:1fr}.rooms{grid-template-columns:repeat(2,1fr)}.card{padding:20px}.webbox{padding:23px;align-items:flex-start;flex-direction:column}.download-card{padding:23px}.footer-inner{justify-content:center;text-align:center}.footer-links{justify-content:center}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="ARIA Chat">
+      <img class="brand-logo" src="https://raw.githubusercontent.com/Arialivechat/arialivechat.github.io/main/aria-logo.png" alt="ARIA Chat logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="brand-fallback">A</span><span>ARIA <span class="gradient">CHAT</span></span>
+    </a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#features" data-i18n="navFeatures">امکانات</a><a href="#rooms" data-i18n="navRooms">روم‌ها</a><a href="#download" data-i18n="navDownload">دانلود</a><a href="#news" data-i18n="navNews">اخبار</a><a href="#faq" data-i18n="navFaq">سؤالات</a>
+    </nav>
+    <div class="navtools">
+      <select class="tool" id="language" aria-label="Language">
+        <option value="fa">فارسی</option><option value="prs">دری</option><option value="en">English</option><option value="ar">العربية</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="fr">Français</option><option value="hi">हिन्दी</option>
+      </select>
+      <button class="tool" id="themeBtn" aria-label="Change theme">☼</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="container hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">ارتباطی تازه، تجربه‌ای متفاوت</span></div>
+      <h1><span data-i18n="heroLine1">با هم، نزدیک‌تر از</span><br><span class="gradient" data-i18n="heroLine2">همیشه</span></h1>
+      <p data-i18n="heroText">آریا چت فضایی برای گفتگو، آشنایی و ساختن ارتباط‌های تازه است. ساده، جذاب و همیشه همراه شما.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk" data-i18n="downloadBtn">⬇ دانلود آریا چت</a>
+        <a class="btn secondary" href="#features" data-i18n="exploreBtn">بیشتر آشنا شوید ←</a>
+      </div>
+      <div class="micro" data-i18n="heroNote">نسخه اندروید • نسخه 1.0.21 • دانلود از وب‌سایت رسمی</div>
+    </div>
+    <div class="visual" aria-label="ARIA Chat preview">
+      <div class="orb"></div>
+      <div class="floating-tag tag-one">✦ <span data-i18n="tagSecure">حریم خصوصی مهم است</span></div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-head">
+            <img src="https://raw.githubusercontent.com/Arialivechat/arialivechat.github.io/main/aria-logo.png" alt="" onerror="this.style.visibility='hidden'">
+            <div><b>ARIA CHAT</b><small data-i18n="onlinePreview">پیش‌نمایش گفتگو</small></div>
+          </div>
+          <div class="chat-label" data-i18n="demoLabel">نمونه نمایشی — نه گفتگوی واقعی</div>
+          <div class="bubble" data-i18n="demo1">سلام! به آریا چت خوش آمدی 👋</div>
+          <div class="bubble me" data-i18n="demo2">سلام، چه خبر از روم‌ها؟</div>
+          <div class="bubble" data-i18n="demo3">دوستان جدید و گفتگوهای تازه منتظر تو هستند ✨</div>
+          <div class="fake-input" data-i18n="demoInput">پیام خود را بنویسید…</div>
+        </div>
+      </div>
+      <div class="floating-tag tag-two">🌍 <span data-i18n="tagGlobal">برای ارتباط با همه</span></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow" data-i18n="featuresEyebrow">تجربه آریا</div><h2 data-i18n="featuresTitle">همه‌چیز برای یک گفتگوی بهتر</h2><p data-i18n="featuresText">امکاناتی برای ارتباط آسان‌تر و تجربه‌ای سرگرم‌کننده‌تر.</p></div>
+      <div class="grid">
+        <article class="card"><div class="iconbox">💬</div><h3 data-i18n="f1t">گفتگوی دوستانه</h3><p data-i18n="f1p">با دوستان خود گفتگو کنید و ارتباط‌های تازه بسازید.</p></article>
+        <article class="card"><div class="iconbox">🌐</div><h3 data-i18n="f2t">روم‌های گفتگو</h3><p data-i18n="f2p">به جمع‌های مختلف بپیوندید و درباره موضوعات موردعلاقه صحبت کنید.</p></article>
+        <article class="card"><div class="iconbox">🎁</div><h3 data-i18n="f3t">امتیاز و هدیه</h3><p data-i18n="f3p">با فعالیت در برنامه امتیاز بگیرید و از امکانات جذاب استفاده کنید.</p></article>
+        <article class="card"><div class="iconbox">🖼️</div><h3 data-i18n="f4t">رسانه و تصویر</h3><p data-i18n="f4p">لحظه‌ها و محتوای خود را در گفتگوها به اشتراک بگذارید.</p></article>
+        <article class="card"><div class="iconbox">🎨</div><h3 data-i18n="f5t">ظاهر دلخواه</h3><p data-i18n="f5p">تجربه‌ای رنگارنگ و شخصی‌سازی‌شده داشته باشید.</p></article>
+        <article class="card"><div class="iconbox">📱</div><h3 data-i18n="f6t">همراه شما</h3><p data-i18n="f6p">برای ارتباط با دوستان، آریا چت را روی گوشی خود داشته باشید.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow" data-i18n="roomsEyebrow">با هم بودن</div><h2 data-i18n="roomsTitle">هر گفتگو، یک دنیای تازه</h2><p data-i18n="roomsText">در روم‌ها می‌توانید افراد و موضوعات تازه پیدا کنید.</p></div>
+      <div class="rooms">
+        <div class="room"><span>🎵</span><b data-i18n="r1">موسیقی</b></div><div class="room"><span>🎮</span><b data-i18n="r2">سرگرمی و بازی</b></div><div class="room"><span>💡</span><b data-i18n="r3">گفتگوی آزاد</b></div><div class="room"><span>🌍</span><b data-i18n="r4">دوستی و آشنایی</b></div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="download">
+    <div class="container download-wrap">
+      <div>
+        <div class="eyebrow" data-i18n="downloadEyebrow">همین حالا شروع کنید</div>
+        <h2 data-i18n="downloadTitle" style="font-size:36px;line-height:1.4">آریا چت را نصب کنید</h2>
+        <p style="color:var(--muted)" data-i18n="downloadText">نسخه اندروید آریا چت را از وب‌سایت رسمی دریافت کنید و به جمع کاربران بپیوندید.</p>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><p><b data-i18n="step1t">دانلود فایل</b><br><span data-i18n="step1p">روی دکمه دانلود بزنید.</span></p></div>
+          <div class="step"><span class="num">2</span><p><b data-i18n="step2t">نصب برنامه</b><br><span data-i18n="step2p">فایل دریافت‌شده را باز و نصب کنید. در صورت درخواست، اجازه نصب از این منبع را فعال کنید.</span></p></div>
+          <div class="step"><span class="num">3</span><p><b data-i18n="step3t">ورود و گفتگو</b><br><span data-i18n="step3p">برنامه را باز کنید و وارد دنیای آریا چت شوید.</span></p></div>
+        </div>
+      </div>
+      <div class="download-card">
+        <h3>ARIA CHAT</h3><div class="version" data-i18n="versionLabel">نسخه 1.0.21 — اندروید</div>
+        <div class="specs"><span>Android</span><span>v1.0.21</span><span>APK</span><span data-i18n="officialFile">فایل رسمی</span></div>
+        <a class="btn primary" style="width:100%" href="https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk" data-i18n="downloadNow">⬇ دریافت فایل نصب</a>
+        <button class="btn secondary" style="width:100%;margin-top:10px" id="copyBtn" data-i18n="copyLink">کپی لینک دانلود</button>
+        <p style="font-size:11px;color:var(--muted);margin:16px 0 0" data-i18n="downloadCaution">فقط از منبع رسمی دانلود کنید. برای نصب، تنظیمات امنیتی گوشی خود را با دقت بررسی کنید.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow" data-i18n="newsEyebrow">همراه با آریا</div><h2 data-i18n="newsTitle">اخبار و اطلاعیه‌ها</h2><p data-i18n="newsText">خبرهای تازه و تغییرات برنامه را از همین بخش دنبال کنید.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><small data-i18n="newsTag1">اطلاعیه</small><h3 data-i18n="news1t">نسخه اندروید آریا چت</h3><p data-i18n="news1p">نسخه 1.0.21 برای دریافت از وب‌سایت رسمی در دسترس است.</p></article>
+        <article class="news-card"><small data-i18n="newsTag2">در حال توسعه</small><h3 data-i18n="news2t">نسخه وب</h3><p data-i18n="news2p">بخش نسخه وب در دست آماده‌سازی است. اخبار راه‌اندازی در همین سایت اعلام می‌شود.</p></article>
+        <article class="news-card"><small data-i18n="newsTag3">ارتباط</small><h3 data-i18n="news3t">پیشنهادهای شما</h3><p data-i18n="news3p">بازخورد کاربران به بهتر شدن تجربه آریا چت کمک می‌کند.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container webbox">
+      <div><h3 data-i18n="webTitle">نسخه وب آریا چت</h3><p data-i18n="webText">نسخه وب در حال آماده‌سازی است. به‌زودی اطلاعات بیشتر منتشر می‌شود.</p></div>
+      <span class="eyebrow"><span class="pulse"></span><span data-i18n="comingSoon">به‌زودی</span></span>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow" data-i18n="faqEyebrow">راهنمای سریع</div><h2 data-i18n="faqTitle">سؤالات متداول</h2></div>
+      <div class="faq">
+        <details><summary data-i18n="q1">چطور آریا چت را دانلود کنم؟</summary><p data-i18n="a1">از دکمه دانلود همین سایت استفاده کنید تا فایل APK نسخه رسمی دریافت شود.</p></details>
+        <details><summary data-i18n="q2">آریا چت برای چه دستگاهی است؟</summary><p data-i18n="a2">فایل ارائه‌شده در این صفحه برای دستگاه‌های اندرویدی است.</p></details>
+        <details><summary data-i18n="q3">آیا نسخه وب آماده است؟</summary><p data-i18n="a3">نسخه وب هنوز در حال آماده‌سازی است و پس از آماده شدن اطلاع‌رسانی می‌شود.</p></details>
+        <details><summary data-i18n="q4">اطلاعات حریم خصوصی را از کجا بخوانم؟</summary><p data-i18n="a4">از پیوند سیاست حفظ حریم خصوصی در پایین همین صفحه استفاده کنید.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> ARIA CHAT — <span data-i18n="rights">تمام حقوق محفوظ است.</span></div>
+    <div class="footer-links">
+      <a href="https://arialivechat.github.io/aria-chat-privacy/" target="_blank" rel="noopener" data-i18n="privacy">حریم خصوصی</a>
+      <a href="mailto:arialivechat@gmail.com" data-i18n="contact">تماس با ما</a>
+      <a href="https://github.com/Arialivechat/arialivechat.github.io" target="_blank" rel="noopener">GitHub</a>
+      <a href="#home" data-i18n="top">بازگشت به بالا ↑</a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const APK_URL="https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk";
+const SITE_URL="https://arialivechat.github.io/";
+const translations={
+fa:{dir:"rtl",navFeatures:"امکانات",navRooms:"روم‌ها",navDownload:"دانلود",navNews:"اخبار",navFaq:"سؤالات",eyebrow:"ارتباطی تازه، تجربه‌ای متفاوت",heroLine1:"با هم، نزدیک‌تر از",heroLine2:"همیشه",heroText:"آریا چت فضایی برای گفتگو، آشنایی و ساختن ارتباط‌های تازه است. ساده، جذاب و همیشه همراه شما.",downloadBtn:"⬇ دانلود آریا چت",exploreBtn:"بیشتر آشنا شوید ←",heroNote:"نسخه اندروید • نسخه 1.0.21 • دانلود از وب‌سایت رسمی",tagSecure:"حریم خصوصی مهم است",onlinePreview:"پیش‌نمایش گفتگو",demoLabel:"نمونه نمایشی — نه گفتگوی واقعی",demo1:"سلام! به آریا چت خوش آمدی 👋",demo2:"سلام، چه خبر از روم‌ها؟",demo3:"دوستان جدید و گفتگوهای تازه منتظر تو هستند ✨",demoInput:"پیام خود را بنویسید…",tagGlobal:"برای ارتباط با همه",featuresEyebrow:"تجربه آریا",featuresTitle:"همه‌چیز برای یک گفتگوی بهتر",featuresText:"امکاناتی برای ارتباط آسان‌تر و تجربه‌ای سرگرم‌کننده‌تر.",f1t:"گفتگوی دوستانه",f1p:"با دوستان خود گفتگو کنید و ارتباط‌های تازه بسازید.",f2t:"روم‌های گفتگو",f2p:"به جمع‌های مختلف بپیوندید و درباره موضوعات موردعلاقه صحبت کنید.",f3t:"امتیاز و هدیه",f3p:"با فعالیت در برنامه امتیاز بگیرید و از امکانات جذاب استفاده کنید.",f4t:"رسانه و تصویر",f4p:"لحظه‌ها و محتوای خود را در گفتگوها به اشتراک بگذارید.",f5t:"ظاهر دلخواه",f5p:"تجربه‌ای رنگارنگ و شخصی‌سازی‌شده داشته باشید.",f6t:"همراه شما",f6p:"برای ارتباط با دوستان، آریا چت را روی گوشی خود داشته باشید.",roomsEyebrow:"با هم بودن",roomsTitle:"هر گفتگو، یک دنیای تازه",roomsText:"در روم‌ها می‌توانید افراد و موضوعات تازه پیدا کنید.",r1:"موسیقی",r2:"سرگرمی و بازی",r3:"گفتگوی آزاد",r4:"دوستی و آشنایی",downloadEyebrow:"همین حالا شروع کنید",downloadTitle:"آریا چت را نصب کنید",downloadText:"نسخه اندروید آریا چت را از وب‌سایت رسمی دریافت کنید و به جمع کاربران بپیوندید.",step1t:"دانلود فایل",step1p:"روی دکمه دانلود بزنید.",step2t:"نصب برنامه",step2p:"فایل دریافت‌شده را باز و نصب کنید. در صورت درخواست، اجازه نصب از این منبع را فعال کنید.",step3t:"ورود و گفتگو",step3p:"برنامه را باز کنید و وارد دنیای آریا چت شوید.",versionLabel:"نسخه 1.0.21 — اندروید",officialFile:"فایل رسمی",downloadNow:"⬇ دریافت فایل نصب",copyLink:"کپی لینک دانلود",downloadCaution:"فقط از منبع رسمی دانلود کنید. برای نصب، تنظیمات امنیتی گوشی خود را با دقت بررسی کنید.",newsEyebrow:"همراه با آریا",newsTitle:"اخبار و اطلاعیه‌ها",newsText:"خبرهای تازه و تغییرات برنامه را از همین بخش دنبال کنید.",newsTag1:"اطلاعیه",news1t:"نسخه اندروید آریا چت",news1p:"نسخه 1.0.21 برای دریافت از وب‌سایت رسمی در دسترس است.",newsTag2:"در حال توسعه",news2t:"نسخه وب",news2p:"بخش نسخه وب در دست آماده‌سازی است. اخبار راه‌اندازی در همین سایت اعلام می‌شود.",newsTag3:"ارتباط",news3t:"پیشنهادهای شما",news3p:"بازخورد کاربران به بهتر شدن تجربه آریا چت کمک می‌کند.",webTitle:"نسخه وب آریا چت",webText:"نسخه وب در حال آماده‌سازی است. به‌زودی اطلاعات بیشتر منتشر می‌شود.",comingSoon:"به‌زودی",faqEyebrow:"راهنمای سریع",faqTitle:"سؤالات متداول",q1:"چطور آریا چت را دانلود کنم؟",a1:"از دکمه دانلود همین سایت استفاده کنید تا فایل APK نسخه رسمی دریافت شود.",q2:"آریا چت برای چه دستگاهی است؟",a2:"فایل ارائه‌شده در این صفحه برای دستگاه‌های اندرویدی است.",q3:"آیا نسخه وب آماده است؟",a3:"نسخه وب هنوز در حال آماده‌سازی است و پس از آماده شدن اطلاع‌رسانی می‌شود.",q4:"اطلاعات حریم خصوصی را از کجا بخوانم؟",a4:"از پیوند سیاست حفظ حریم خصوصی در پایین همین صفحه استفاده کنید.",rights:"تمام حقوق محفوظ است.",privacy:"حریم خصوصی",contact:"تماس با ما",top:"بازگشت به بالا ↑",copied:"لینک دانلود کپی شد.",copyFailed:"کپی خودکار انجام نشد؛ لینک دانلود را از دکمه دریافت باز کنید."},
+prs:{dir:"rtl",navFeatures:"امکانات",navRooms:"اتاق‌ها",navDownload:"دانلود",navNews:"خبرها",navFaq:"پرسش‌ها",eyebrow:"ارتباط تازه، تجربه متفاوت",heroLine1:"با هم، نزدیک‌تر از",heroLine2:"همیشه",heroText:"آریا چت جایی برای گفتگو، آشنایی و ساختن ارتباط‌های تازه است؛ ساده، جذاب و همیشه همراه شما.",downloadBtn:"⬇ دانلود آریا چت",exploreBtn:"بیشتر بشناسید ←",heroNote:"نسخه اندروید • نسخه 1.0.21 • دانلود از وب‌سایت رسمی",tagSecure:"حریم خصوصی مهم است",onlinePreview:"پیش‌نمایش گفتگو",demoLabel:"نمونه نمایشی — گفتگوی واقعی نیست",demo1:"سلام! به آریا چت خوش آمدید 👋",demo2:"سلام، از اتاق‌ها چه خبر؟",demo3:"دوستان تازه و گفتگوهای نو منتظر شما هستند ✨",demoInput:"پیام خود را بنویسید…",tagGlobal:"برای ارتباط با همه",featuresEyebrow:"تجربه آریا",featuresTitle:"همه چیز برای گفتگوی بهتر",featuresText:"امکاناتی برای ارتباط آسان‌تر و تجربه سرگرم‌کننده‌تر.",f1t:"گفتگوی دوستانه",f1p:"با دوستان خود گفتگو کنید و ارتباط‌های تازه بسازید.",f2t:"اتاق‌های گفتگو",f2p:"به جمع‌های مختلف بپیوندید و درباره موضوعات دلخواه صحبت کنید.",f3t:"امتیاز و هدیه",f3p:"با فعالیت در برنامه امتیاز بگیرید و از امکانات جذاب استفاده کنید.",f4t:"رسانه و تصویر",f4p:"لحظه‌ها و محتوای خود را در گفتگوها شریک بسازید.",f5t:"ظاهر دلخواه",f5p:"تجربه‌ای رنگارنگ و شخصی‌سازی‌شده داشته باشید.",f6t:"همراه شما",f6p:"آریا چت را برای ارتباط با دوستان در گوشی خود داشته باشید.",roomsEyebrow:"با هم بودن",roomsTitle:"هر گفتگو، یک دنیای تازه",roomsText:"در اتاق‌ها می‌توانید افراد و موضوعات تازه پیدا کنید.",r1:"موسیقی",r2:"سرگرمی و بازی",r3:"گفتگوی آزاد",r4:"دوستی و آشنایی",downloadEyebrow:"همین حالا آغاز کنید",downloadTitle:"آریا چت را نصب کنید",downloadText:"نسخه اندروید آریا چت را از وب‌سایت رسمی بگیرید و به جمع کاربران بپیوندید.",step1t:"دانلود فایل",step1p:"روی دکمه دانلود بزنید.",step2t:"نصب برنامه",step2p:"فایل دانلودشده را باز و نصب کنید. اگر خواسته شد، اجازه نصب از این منبع را فعال سازید.",step3t:"ورود و گفتگو",step3p:"برنامه را باز کنید و وارد دنیای آریا چت شوید.",versionLabel:"نسخه 1.0.21 — اندروید",officialFile:"فایل رسمی",downloadNow:"⬇ دریافت فایل نصب",copyLink:"کپی لینک دانلود",downloadCaution:"فقط از منبع رسمی دانلود کنید و تنظیمات امنیتی گوشی را با دقت بررسی نمایید.",newsEyebrow:"همراه آریا",newsTitle:"خبرها و اطلاعیه‌ها",newsText:"خبرهای تازه و تغییرات برنامه را از همین بخش دنبال کنید.",newsTag1:"اطلاعیه",news1t:"نسخه اندروید آریا چت",news1p:"نسخه 1.0.21 از وب‌سایت رسمی قابل دریافت است.",newsTag2:"در حال توسعه",news2t:"نسخه وب",news2p:"نسخه وب در حال آماده‌سازی است. خبر راه‌اندازی در همین سایت نشر می‌شود.",newsTag3:"ارتباط",news3t:"پیشنهادهای شما",news3p:"نظر کاربران به بهتر شدن آریا چت کمک می‌کند.",webTitle:"نسخه وب آریا چت",webText:"نسخه وب در حال آماده‌سازی است. به‌زودی معلومات بیشتر نشر می‌شود.",comingSoon:"به‌زودی",faqEyebrow:"راهنمای سریع",faqTitle:"پرسش‌های متداول",q1:"چگونه آریا چت را دانلود کنم؟",a1:"از دکمه دانلود همین سایت استفاده کنید تا فایل APK نسخه رسمی دریافت شود.",q2:"آریا چت برای کدام دستگاه است؟",a2:"فایل این صفحه برای دستگاه‌های اندرویدی است.",q3:"آیا نسخه وب آماده است؟",a3:"نسخه وب هنوز در حال آماده‌سازی است و پس از آماده شدن اطلاع‌رسانی می‌شود.",q4:"معلومات حریم خصوصی را از کجا بخوانم؟",a4:"از پیوند سیاست حفظ حریم خصوصی در پایین همین صفحه استفاده کنید.",rights:"تمام حقوق محفوظ است.",privacy:"حریم خصوصی",contact:"تماس با ما",top:"بازگشت به بالا ↑",copied:"لینک دانلود کاپی شد.",copyFailed:"کاپی خودکار انجام نشد؛ از دکمه دانلود استفاده کنید."},
+en:{dir:"ltr",navFeatures:"Features",navRooms:"Rooms",navDownload:"Download",navNews:"News",navFaq:"FAQ",eyebrow:"A fresh connection, a different experience",heroLine1:"Closer together,",heroLine2:"than ever",heroText:"ARIA Chat is a place to talk, meet people and build new connections. Simple, engaging and always with you.",downloadBtn:"⬇ Download ARIA Chat",exploreBtn:"Explore features →",heroNote:"Android app • Version 1.0.21 • Official website download",tagSecure:"Your privacy matters",onlinePreview:"Chat preview",demoLabel:"Demo preview — not a live chat",demo1:"Hello! Welcome to ARIA Chat 👋",demo2:"Hi, what's happening in the rooms?",demo3:"New friends and conversations are waiting for you ✨",demoInput:"Write a message…",tagGlobal:"Connect with everyone",featuresEyebrow:"The ARIA experience",featuresTitle:"Everything for better conversations",featuresText:"Features designed to make connecting easier and more enjoyable.",f1t:"Friendly messaging",f1p:"Chat with friends and make new connections.",f2t:"Chat rooms",f2p:"Join different communities and talk about topics you enjoy.",f3t:"Points and gifts",f3p:"Earn points through activity and enjoy engaging features.",f4t:"Media sharing",f4p:"Share moments and content in your conversations.",f5t:"Your style",f5p:"Enjoy a colorful experience with a personal touch.",f6t:"With you anywhere",f6p:"Keep ARIA Chat on your phone and stay connected.",roomsEyebrow:"Together",roomsTitle:"Every conversation opens a new world",roomsText:"Discover people and topics in chat rooms.",r1:"Music",r2:"Games & fun",r3:"Open chat",r4:"Friends & meeting",downloadEyebrow:"Get started today",downloadTitle:"Install ARIA Chat",downloadText:"Get the Android version from the official website and join the community.",step1t:"Download",step1p:"Tap the download button.",step2t:"Install the app",step2p:"Open the downloaded file and install it. If prompted, allow installation from this source.",step3t:"Sign in and chat",step3p:"Open the app and step into the world of ARIA Chat.",versionLabel:"Version 1.0.21 — Android",officialFile:"Official file",downloadNow:"⬇ Get the APK",copyLink:"Copy download link",downloadCaution:"Download only from the official source. Review your phone's security settings carefully before installing.",newsEyebrow:"Stay with ARIA",newsTitle:"News and announcements",newsText:"Follow app updates and announcements here.",newsTag1:"Announcement",news1t:"ARIA Chat for Android",news1p:"Version 1.0.21 is available from the official website.",newsTag2:"In development",news2t:"Web version",news2p:"The web version is being prepared. Launch updates will be posted here.",newsTag3:"Community",news3t:"Your feedback",news3p:"User feedback helps improve the ARIA Chat experience.",webTitle:"ARIA Chat Web",webText:"The web version is in preparation. More information will be shared soon.",comingSoon:"Coming soon",faqEyebrow:"Quick help",faqTitle:"Frequently asked questions",q1:"How do I download ARIA Chat?",a1:"Use the download button on this website to get the official APK.",q2:"Which devices are supported?",a2:"The file on this page is for Android devices.",q3:"Is the web version ready?",a3:"The web version is still in preparation. We will announce it when it is ready.",q4:"Where can I read the privacy policy?",a4:"Use the Privacy Policy link at the bottom of this page.",rights:"All rights reserved.",privacy:"Privacy policy",contact:"Contact us",top:"Back to top ↑",copied:"Download link copied.",copyFailed:"Automatic copy failed. Use the download button instead."},
+ar:{dir:"rtl",navFeatures:"المميزات",navRooms:"الغرف",navDownload:"تنزيل",navNews:"الأخبار",navFaq:"الأسئلة",eyebrow:"تواصل جديد وتجربة مختلفة",heroLine1:"معًا، أقرب",heroLine2:"من أي وقت",heroText:"آريا شات مساحة للدردشة والتعارف وبناء علاقات جديدة. بسيط وممتع ودائمًا معك.",downloadBtn:"⬇ تنزيل آريا شات",exploreBtn:"اكتشف المزيد ←",heroNote:"أندرويد • الإصدار 1.0.21 • من الموقع الرسمي",tagSecure:"خصوصيتك مهمة",onlinePreview:"معاينة الدردشة",demoLabel:"عرض تجريبي — ليس محادثة حقيقية",demo1:"مرحبًا! أهلًا بك في آريا شات 👋",demo2:"مرحبًا، ما الجديد في الغرف؟",demo3:"أصدقاء ومحادثات جديدة بانتظارك ✨",demoInput:"اكتب رسالتك…",tagGlobal:"تواصل مع الجميع",featuresEyebrow:"تجربة آريا",featuresTitle:"كل ما تحتاجه لمحادثة أفضل",featuresText:"ميزات تجعل التواصل أسهل وأكثر متعة.",f1t:"محادثات ودية",f1p:"تحدث مع أصدقائك وأنشئ علاقات جديدة.",f2t:"غرف الدردشة",f2p:"انضم إلى المجتمعات وتحدث عن اهتماماتك.",f3t:"النقاط والهدايا",f3p:"اجمع النقاط من خلال نشاطك واستمتع بالميزات.",f4t:"مشاركة الوسائط",f4p:"شارك الصور واللحظات في محادثاتك.",f5t:"مظهرك الخاص",f5p:"استمتع بتجربة ملونة تناسب ذوقك.",f6t:"معك دائمًا",f6p:"احتفظ بآريا شات على هاتفك وابقَ على اتصال.",roomsEyebrow:"معًا",roomsTitle:"كل محادثة تفتح عالمًا جديدًا",roomsText:"اكتشف أشخاصًا وموضوعات جديدة في الغرف.",r1:"الموسيقى",r2:"الألعاب والترفيه",r3:"دردشة مفتوحة",r4:"الصداقة والتعارف",downloadEyebrow:"ابدأ الآن",downloadTitle:"ثبّت آريا شات",downloadText:"احصل على إصدار أندرويد من الموقع الرسمي وانضم إلى المجتمع.",step1t:"تنزيل الملف",step1p:"اضغط على زر التنزيل.",step2t:"تثبيت التطبيق",step2p:"افتح الملف الذي تم تنزيله وثبّته. اسمح بالتثبيت من هذا المصدر إذا طُلب منك ذلك.",step3t:"تسجيل الدخول والدردشة",step3p:"افتح التطبيق وابدأ رحلتك مع آريا شات.",versionLabel:"الإصدار 1.0.21 — أندرويد",officialFile:"ملف رسمي",downloadNow:"⬇ تنزيل ملف APK",copyLink:"نسخ رابط التنزيل",downloadCaution:"نزّل التطبيق من المصدر الرسمي فقط وتحقق من إعدادات أمان هاتفك قبل التثبيت.",newsEyebrow:"ابقَ مع آريا",newsTitle:"الأخبار والإعلانات",newsText:"تابع آخر التحديثات والإعلانات هنا.",newsTag1:"إعلان",news1t:"آريا شات لأندرويد",news1p:"الإصدار 1.0.21 متاح من الموقع الرسمي.",newsTag2:"قيد التطوير",news2t:"نسخة الويب",news2p:"يجري إعداد نسخة الويب وسيتم نشر أخبار الإطلاق هنا.",newsTag3:"المجتمع",news3t:"ملاحظاتكم",news3p:"تساعد آراء المستخدمين على تحسين آريا شات.",webTitle:"آريا شات على الويب",webText:"نسخة الويب قيد الإعداد. سنشارك المزيد من المعلومات قريبًا.",comingSoon:"قريبًا",faqEyebrow:"مساعدة سريعة",faqTitle:"الأسئلة الشائعة",q1:"كيف أنزّل آريا شات؟",a1:"استخدم زر التنزيل في هذا الموقع للحصول على ملف APK الرسمي.",q2:"ما الأجهزة المدعومة؟",a2:"الملف الموجود في هذه الصفحة مخصص لأجهزة أندرويد.",q3:"هل نسخة الويب جاهزة؟",a3:"نسخة الويب قيد الإعداد وسنعلن عنها عند جاهزيتها.",q4:"أين أقرأ سياسة الخصوصية؟",a4:"استخدم رابط سياسة الخصوصية أسفل هذه الصفحة.",rights:"جميع الحقوق محفوظة.",privacy:"سياسة الخصوصية",contact:"اتصل بنا",top:"العودة للأعلى ↑",copied:"تم نسخ رابط التنزيل.",copyFailed:"تعذر النسخ تلقائيًا. استخدم زر التنزيل."},
+ru:{dir:"ltr",navFeatures:"Возможности",navRooms:"Комнаты",navDownload:"Скачать",navNews:"Новости",navFaq:"Вопросы",eyebrow:"Новое общение — новый опыт",heroLine1:"Становимся",heroLine2:"ближе",heroText:"ARIA Chat — место для общения, знакомств и новых связей. Просто, удобно и всегда рядом.",downloadBtn:"⬇ Скачать ARIA Chat",exploreBtn:"Подробнее →",heroNote:"Android • Версия 1.0.21 • Официальный сайт",tagSecure:"Ваша конфиденциальность важна",onlinePreview:"Предпросмотр чата",demoLabel:"Демонстрация — не реальный чат",demo1:"Привет! Добро пожаловать в ARIA Chat 👋",demo2:"Привет, что нового в комнатах?",demo3:"Новые друзья и беседы ждут вас ✨",demoInput:"Напишите сообщение…",tagGlobal:"Общайтесь со всеми",featuresEyebrow:"Опыт ARIA",featuresTitle:"Всё для комфортного общения",featuresText:"Функции, которые делают общение проще и интереснее.",f1t:"Личные сообщения",f1p:"Общайтесь с друзьями и находите новые знакомства.",f2t:"Чаты-комнаты",f2p:"Присоединяйтесь к сообществам и обсуждайте интересные темы.",f3t:"Баллы и подарки",f3p:"Получайте баллы за активность и используйте интересные функции.",f4t:"Обмен медиа",f4p:"Делитесь моментами и материалами в беседах.",f5t:"Ваш стиль",f5p:"Настраивайте яркий и удобный интерфейс.",f6t:"Всегда рядом",f6p:"Установите ARIA Chat на телефон и оставайтесь на связи.",roomsEyebrow:"Вместе",roomsTitle:"Каждый разговор — новый мир",roomsText:"Находите людей и интересные темы в комнатах.",r1:"Музыка",r2:"Игры и развлечения",r3:"Свободное общение",r4:"Дружба и знакомства",downloadEyebrow:"Начните сейчас",downloadTitle:"Установите ARIA Chat",downloadText:"Скачайте Android-версию с официального сайта и присоединяйтесь к сообществу.",step1t:"Скачивание",step1p:"Нажмите кнопку загрузки.",step2t:"Установка",step2p:"Откройте скачанный файл и установите приложение. При запросе разрешите установку из этого источника.",step3t:"Вход и общение",step3p:"Откройте приложение и начните пользоваться ARIA Chat.",versionLabel:"Версия 1.0.21 — Android",officialFile:"Официальный файл",downloadNow:"⬇ Скачать APK",copyLink:"Скопировать ссылку",downloadCaution:"Скачивайте только из официального источника и внимательно проверьте настройки безопасности.",newsEyebrow:"Будьте с ARIA",newsTitle:"Новости и объявления",newsText:"Следите за обновлениями и объявлениями здесь.",newsTag1:"Объявление",news1t:"ARIA Chat для Android",news1p:"Версия 1.0.21 доступна на официальном сайте.",newsTag2:"В разработке",news2t:"Веб-версия",news2p:"Веб-версия готовится. Новости о запуске появятся здесь.",newsTag3:"Сообщество",news3t:"Ваши отзывы",news3p:"Отзывы пользователей помогают улучшать ARIA Chat.",webTitle:"ARIA Chat Web",webText:"Веб-версия находится в разработке. Скоро появится дополнительная информация.",comingSoon:"Скоро",faqEyebrow:"Быстрая помощь",faqTitle:"Частые вопросы",q1:"Как скачать ARIA Chat?",a1:"Нажмите кнопку загрузки на этом сайте, чтобы получить официальный APK.",q2:"Для каких устройств приложение?",a2:"Файл на этой странице предназначен для Android.",q3:"Веб-версия уже готова?",a3:"Веб-версия ещё готовится. Мы сообщим, когда она будет доступна.",q4:"Где прочитать политику конфиденциальности?",a4:"Перейдите по ссылке внизу страницы.",rights:"Все права защищены.",privacy:"Конфиденциальность",contact:"Связаться с нами",top:"Наверх ↑",copied:"Ссылка скопирована.",copyFailed:"Не удалось скопировать. Используйте кнопку загрузки."},
+ur:{dir:"rtl",navFeatures:"خصوصیات",navRooms:"رومز",navDownload:"ڈاؤن لوڈ",navNews:"خبریں",navFaq:"سوالات",eyebrow:"نیا رابطہ، نیا تجربہ",heroLine1:"ہم سب، پہلے سے",heroLine2:"زیادہ قریب",heroText:"آریا چیٹ گفتگو، نئے لوگوں سے ملنے اور تعلقات بنانے کی جگہ ہے۔ آسان، دلچسپ اور ہمیشہ آپ کے ساتھ۔",downloadBtn:"⬇ آریا چیٹ ڈاؤن لوڈ کریں",exploreBtn:"مزید جانیں ←",heroNote:"اینڈرائیڈ • ورژن 1.0.21 • آفیشل ویب سائٹ",tagSecure:"آپ کی رازداری اہم ہے",onlinePreview:"چیٹ کا پیش منظر",demoLabel:"نمونہ — حقیقی گفتگو نہیں",demo1:"سلام! آریا چیٹ میں خوش آمدید 👋",demo2:"سلام، رومز میں کیا نیا ہے؟",demo3:"نئے دوست اور گفتگو آپ کے منتظر ہیں ✨",demoInput:"پیغام لکھیں…",tagGlobal:"سب سے رابطہ کریں",featuresEyebrow:"آریا کا تجربہ",featuresTitle:"بہتر گفتگو کے لیے سب کچھ",featuresText:"ایسی خصوصیات جو رابطے کو آسان اور دلچسپ بنائیں۔",f1t:"دوستانہ گفتگو",f1p:"دوستوں سے بات کریں اور نئے تعلقات بنائیں۔",f2t:"چیٹ رومز",f2p:"مختلف گروپس میں شامل ہوں اور پسندیدہ موضوعات پر بات کریں۔",f3t:"پوائنٹس اور تحائف",f3p:"سرگرمی سے پوائنٹس حاصل کریں اور دلچسپ سہولتیں استعمال کریں۔",f4t:"میڈیا شیئرنگ",f4p:"گفتگو میں تصاویر اور لمحات شیئر کریں۔",f5t:"اپنی پسند کا انداز",f5p:"رنگین اور اپنی مرضی کا تجربہ حاصل کریں۔",f6t:"ہمیشہ ساتھ",f6p:"آریا چیٹ اپنے فون میں رکھیں اور رابطے میں رہیں۔",roomsEyebrow:"ساتھ ساتھ",roomsTitle:"ہر گفتگو ایک نئی دنیا",roomsText:"رومز میں نئے لوگوں اور موضوعات کو دریافت کریں۔",r1:"موسیقی",r2:"کھیل اور تفریح",r3:"آزاد گفتگو",r4:"دوستی اور ملاقات",downloadEyebrow:"آج ہی شروع کریں",downloadTitle:"آریا چیٹ انسٹال کریں",downloadText:"آفیشل ویب سائٹ سے اینڈرائیڈ ورژن حاصل کریں اور کمیونٹی میں شامل ہوں۔",step1t:"فائل ڈاؤن لوڈ",step1p:"ڈاؤن لوڈ بٹن دبائیں۔",step2t:"ایپ انسٹال کریں",step2p:"ڈاؤن لوڈ فائل کھول کر انسٹال کریں۔ اگر پوچھا جائے تو اس ذریعے سے انسٹالیشن کی اجازت دیں۔",step3t:"لاگ اِن اور گفتگو",step3p:"ایپ کھولیں اور آریا چیٹ کی دنیا میں داخل ہوں۔",versionLabel:"ورژن 1.0.21 — اینڈرائیڈ",officialFile:"آفیشل فائل",downloadNow:"⬇ APK حاصل کریں",copyLink:"ڈاؤن لوڈ لنک کاپی کریں",downloadCaution:"صرف آفیشل ذریعے سے ڈاؤن لوڈ کریں اور انسٹالیشن سے پہلے فون کی سکیورٹی سیٹنگز دیکھیں۔",newsEyebrow:"آریا کے ساتھ",newsTitle:"خبریں اور اعلانات",newsText:"ایپ کی تازہ معلومات یہاں دیکھیں۔",newsTag1:"اعلان",news1t:"آریا چیٹ اینڈرائیڈ",news1p:"ورژن 1.0.21 آفیشل ویب سائٹ سے دستیاب ہے۔",newsTag2:"تیاری جاری ہے",news2t:"ویب ورژن",news2p:"ویب ورژن تیار کیا جا رہا ہے۔ آغاز کی خبر اسی سائٹ پر دی جائے گی۔",newsTag3:"کمیونٹی",news3t:"آپ کی تجاویز",news3p:"صارفین کی رائے آریا چیٹ کو بہتر بنانے میں مدد دیتی ہے۔",webTitle:"آریا چیٹ ویب",webText:"ویب ورژن کی تیاری جاری ہے۔ مزید معلومات جلد شیئر کی جائیں گی۔",comingSoon:"جلد آرہا ہے",faqEyebrow:"فوری رہنمائی",faqTitle:"اکثر پوچھے گئے سوالات",q1:"آریا چیٹ کیسے ڈاؤن لوڈ کروں؟",a1:"آفیشل APK حاصل کرنے کے لیے اس ویب سائٹ کا ڈاؤن لوڈ بٹن استعمال کریں۔",q2:"یہ کن آلات کے لیے ہے؟",a2:"اس صفحے کی فائل اینڈرائیڈ آلات کے لیے ہے۔",q3:"کیا ویب ورژن تیار ہے؟",a3:"ویب ورژن ابھی تیار ہو رہا ہے۔ تیار ہونے پر اعلان کیا جائے گا۔",q4:"پرائیویسی پالیسی کہاں پڑھوں؟",a4:"صفحے کے نیچے پرائیویسی پالیسی کے لنک پر جائیں۔",rights:"جملہ حقوق محفوظ ہیں۔",privacy:"رازداری کی پالیسی",contact:"رابطہ کریں",top:"اوپر جائیں ↑",copied:"ڈاؤن لوڈ لنک کاپی ہوگیا۔",copyFailed:"کاپی نہیں ہوسکا۔ ڈاؤن لوڈ بٹن استعمال کریں۔"},
+fr:{dir:"ltr",navFeatures:"Fonctionnalités",navRooms:"Salons",navDownload:"Télécharger",navNews:"Actualités",navFaq:"FAQ",eyebrow:"Un nouveau lien, une autre expérience",heroLine1:"Plus proches,",heroLine2:"que jamais",heroText:"ARIA Chat est un espace pour discuter, faire des rencontres et créer de nouveaux liens. Simple, agréable et toujours avec vous.",downloadBtn:"⬇ Télécharger ARIA Chat",exploreBtn:"Découvrir →",heroNote:"Android • Version 1.0.21 • Site officiel",tagSecure:"Votre confidentialité compte",onlinePreview:"Aperçu de discussion",demoLabel:"Démo — pas une conversation réelle",demo1:"Bonjour ! Bienvenue sur ARIA Chat 👋",demo2:"Salut, quoi de neuf dans les salons ?",demo3:"De nouveaux amis et échanges vous attendent ✨",demoInput:"Écrire un message…",tagGlobal:"Restez connectés",featuresEyebrow:"L’expérience ARIA",featuresTitle:"Tout pour mieux communiquer",featuresText:"Des fonctions pour rendre les échanges plus simples et agréables.",f1t:"Messagerie conviviale",f1p:"Discutez avec vos amis et créez de nouveaux liens.",f2t:"Salons de discussion",f2p:"Rejoignez des communautés et échangez sur vos sujets préférés.",f3t:"Points et cadeaux",f3p:"Gagnez des points grâce à votre activité et profitez des options.",f4t:"Partage de médias",f4p:"Partagez vos moments et contenus dans les conversations.",f5t:"Votre style",f5p:"Profitez d’une interface colorée et personnalisée.",f6t:"Toujours avec vous",f6p:"Gardez ARIA Chat sur votre téléphone et restez connecté.",roomsEyebrow:"Ensemble",roomsTitle:"Chaque échange ouvre un nouveau monde",roomsText:"Découvrez des personnes et des sujets dans les salons.",r1:"Musique",r2:"Jeux et loisirs",r3:"Discussion libre",r4:"Amitié et rencontres",downloadEyebrow:"Commencez maintenant",downloadTitle:"Installer ARIA Chat",downloadText:"Téléchargez la version Android depuis le site officiel et rejoignez la communauté.",step1t:"Télécharger",step1p:"Appuyez sur le bouton de téléchargement.",step2t:"Installer l’application",step2p:"Ouvrez le fichier téléchargé et installez-le. Si demandé, autorisez l’installation depuis cette source.",step3t:"Se connecter et discuter",step3p:"Ouvrez l’application et découvrez ARIA Chat.",versionLabel:"Version 1.0.21 — Android",officialFile:"Fichier officiel",downloadNow:"⬇ Télécharger l’APK",copyLink:"Copier le lien",downloadCaution:"Téléchargez uniquement depuis la source officielle et vérifiez les paramètres de sécurité avant l’installation.",newsEyebrow:"Avec ARIA",newsTitle:"Actualités et annonces",newsText:"Retrouvez ici les nouveautés et les mises à jour.",newsTag1:"Annonce",news1t:"ARIA Chat pour Android",news1p:"La version 1.0.21 est disponible sur le site officiel.",newsTag2:"En développement",news2t:"Version web",news2p:"La version web est en préparation. Les informations de lancement seront publiées ici.",newsTag3:"Communauté",news3t:"Vos suggestions",news3p:"Vos retours contribuent à améliorer ARIA Chat.",webTitle:"ARIA Chat Web",webText:"La version web est en préparation. Plus d’informations bientôt.",comingSoon:"Bientôt",faqEyebrow:"Aide rapide",faqTitle:"Questions fréquentes",q1:"Comment télécharger ARIA Chat ?",a1:"Utilisez le bouton de téléchargement de ce site pour obtenir l’APK officiel.",q2:"Quels appareils sont compatibles ?",a2:"Le fichier proposé sur cette page est destiné aux appareils Android.",q3:"La version web est-elle prête ?",a3:"La version web est encore en préparation. Nous l’annoncerons lorsqu’elle sera prête.",q4:"Où lire la politique de confidentialité ?",a4:"Utilisez le lien Politique de confidentialité en bas de page.",rights:"Tous droits réservés.",privacy:"Confidentialité",contact:"Nous contacter",top:"Retour en haut ↑",copied:"Lien de téléchargement copié.",copyFailed:"Copie automatique impossible. Utilisez le bouton de téléchargement."},
+hi:{dir:"ltr",navFeatures:"विशेषताएँ",navRooms:"रूम",navDownload:"डाउनलोड",navNews:"समाचार",navFaq:"सवाल",eyebrow:"नया जुड़ाव, नया अनुभव",heroLine1:"हम साथ हैं,",heroLine2:"पहले से करीब",heroText:"ARIA Chat बातचीत, नए लोगों से मिलने और नए संबंध बनाने की जगह है। सरल, आकर्षक और हमेशा आपके साथ।",downloadBtn:"⬇ ARIA Chat डाउनलोड करें",exploreBtn:"और जानें →",heroNote:"Android ऐप • संस्करण 1.0.21 • आधिकारिक वेबसाइट",tagSecure:"आपकी गोपनीयता महत्वपूर्ण है",onlinePreview:"चैट पूर्वावलोकन",demoLabel:"डेमो — वास्तविक चैट नहीं",demo1:"नमस्ते! ARIA Chat में आपका स्वागत है 👋",demo2:"नमस्ते, रूम में क्या नया है?",demo3:"नए दोस्त और बातचीत आपका इंतज़ार कर रहे हैं ✨",demoInput:"संदेश लिखें…",tagGlobal:"सबसे जुड़ें",featuresEyebrow:"ARIA अनुभव",featuresTitle:"बेहतर बातचीत के लिए सब कुछ",featuresText:"ऐसी सुविधाएँ जो जुड़ना आसान और मज़ेदार बनाती हैं।",f1t:"दोस्ताना संदेश",f1p:"दोस्तों से बात करें और नए संबंध बनाएँ।",f2t:"चैट रूम",f2p:"समुदायों से जुड़ें और पसंदीदा विषयों पर बात करें।",f3t:"पॉइंट और उपहार",f3p:"गतिविधि से पॉइंट कमाएँ और सुविधाओं का आनंद लें।",f4t:"मीडिया साझा करें",f4p:"बातचीत में तस्वीरें और पल साझा करें।",f5t:"अपनी पसंद का रूप",f5p:"रंगीन और व्यक्तिगत अनुभव पाएँ।",f6t:"हमेशा साथ",f6p:"अपने फ़ोन पर ARIA Chat रखें और जुड़े रहें।",roomsEyebrow:"साथ मिलकर",roomsTitle:"हर बातचीत एक नई दुनिया",roomsText:"चैट रूम में नए लोगों और विषयों को खोजें।",r1:"संगीत",r2:"खेल और मनोरंजन",r3:"खुली बातचीत",r4:"दोस्ती और मुलाकात",downloadEyebrow:"आज ही शुरू करें",downloadTitle:"ARIA Chat इंस्टॉल करें",downloadText:"आधिकारिक वेबसाइट से Android संस्करण डाउनलोड करें और समुदाय से जुड़ें।",step1t:"फ़ाइल डाउनलोड",step1p:"डाउनलोड बटन दबाएँ।",step2t:"ऐप इंस्टॉल करें",step2p:"डाउनलोड की गई फ़ाइल खोलें और इंस्टॉल करें। पूछे जाने पर इस स्रोत से इंस्टॉल करने की अनुमति दें।",step3t:"लॉगिन और चैट",step3p:"ऐप खोलें और ARIA Chat की दुनिया में आएँ।",versionLabel:"संस्करण 1.0.21 — Android",officialFile:"आधिकारिक फ़ाइल",downloadNow:"⬇ APK प्राप्त करें",copyLink:"डाउनलोड लिंक कॉपी करें",downloadCaution:"केवल आधिकारिक स्रोत से डाउनलोड करें और इंस्टॉल करने से पहले सुरक्षा सेटिंग जाँचें।",newsEyebrow:"ARIA के साथ",newsTitle:"समाचार और घोषणाएँ",newsText:"ऐप के अपडेट और घोषणाएँ यहाँ देखें।",newsTag1:"घोषणा",news1t:"Android के लिए ARIA Chat",news1p:"संस्करण 1.0.21 आधिकारिक वेबसाइट पर उपलब्ध है।",newsTag2:"विकास जारी",news2t:"वेब संस्करण",news2p:"वेब संस्करण तैयार किया जा रहा है। लॉन्च की जानकारी यहाँ दी जाएगी।",newsTag3:"समुदाय",news3t:"आपकी राय",news3p:"उपयोगकर्ताओं की प्रतिक्रिया ARIA Chat को बेहतर बनाने में मदद करती है।",webTitle:"ARIA Chat वेब",webText:"वेब संस्करण तैयार हो रहा है। अधिक जानकारी जल्द साझा की जाएगी।",comingSoon:"जल्द आ रहा है",faqEyebrow:"त्वरित सहायता",faqTitle:"अक्सर पूछे जाने वाले सवाल",q1:"ARIA Chat कैसे डाउनलोड करें?",a1:"आधिकारिक APK पाने के लिए इस वेबसाइट का डाउनलोड बटन दबाएँ।",q2:"यह किन उपकरणों के लिए है?",a2:"इस पृष्ठ की फ़ाइल Android उपकरणों के लिए है।",q3:"क्या वेब संस्करण तैयार है?",a3:"वेब संस्करण अभी तैयार हो रहा है। तैयार होने पर घोषणा की जाएगी।",q4:"गोपनीयता नीति कहाँ पढ़ें?",a4:"पृष्ठ के नीचे गोपनीयता नीति लिंक खोलें।",rights:"सर्वाधिकार सुरक्षित।",privacy:"गोपनीयता नीति",contact:"संपर्क करें",top:"ऊपर जाएँ ↑",copied:"डाउनलोड लिंक कॉपी हो गया।",copyFailed:"कॉपी नहीं हो सका। डाउनलोड बटन का उपयोग करें।"}
+};
+const languageSelect=document.getElementById("language");
+function applyLanguage(code){
+  const lang=translations[code]||translations.fa;
+  document.documentElement.lang=code==="prs"?"fa":code;
+  document.documentElement.dir=lang.dir;
+  document.body.dir=lang.dir;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const key=el.dataset.i18n;
+    if(lang[key]!==undefined) el.textContent=lang[key];
+  });
+  languageSelect.value=code;
+  try{localStorage.setItem("aria-language",code)}catch(e){}
+}
+function detectLanguage(){
+  try{
+    const saved=localStorage.getItem("aria-language");
+    if(saved&&translations[saved]) return saved;
+  }catch(e){}
+  const browser=(navigator.language||"fa").toLowerCase();
+  if(browser.startsWith("prs")) return "prs";
+  if(browser.startsWith("fa")) return "fa";
+  if(browser.startsWith("ar")) return "ar";
+  if(browser.startsWith("ru")) return "ru";
+  if(browser.startsWith("ur")) return "ur";
+  if(browser.startsWith("fr")) return "fr";
+  if(browser.startsWith("hi")) return "hi";
+  return "en";
+}
+languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
+applyLanguage(detectLanguage());
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+document.getElementById("themeBtn").addEventListener("click",()=>{
+  document.body.classList.toggle("light");
+  try{localStorage.setItem("aria-theme",document.body.classList.contains("light")?"light":"dark")}catch(e){}
+});
+try{if(localStorage.getItem("aria-theme")==="light")document.body.classList.add("light")}catch(e){}
+const toast=document.getElementById("toast");
+function showToast(message){toast.textContent=message;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),2400)}
+document.getElementById("copyBtn").addEventListener("click",async()=>{
+  const t=translations[languageSelect.value]||translations.fa;
+  try{await navigator.clipboard.writeText(APK_URL);showToast(t.copied)}
+  catch(e){showToast(t.copyFailed)}
+});
+if("serviceWorker" in navigator && location.protocol==="https:"){
+  // This page does not register a service worker; keeping the site lightweight and cache-safe.
+}
+</script>
+
+<style id="aria-ai-compact-header">
+/* فشرده‌سازی سربرگ ARIA AI برای افزایش فضای گفتگو */
+#aria-ai-window #aria-ai-header {
+  box-sizing: border-box !important;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 8px 12px !important;
+  flex: 0 0 auto !important;
+}
+#aria-ai-window #aria-ai-header strong {
+  font-size: 15px !important;
+  line-height: 1.35 !important;
+}
+#aria-ai-window #aria-ai-header small {
+  margin-top: 2px !important;
+  font-size: 9px !important;
+  line-height: 1.35 !important;
+}
+#aria-ai-window #aria-ai-close {
+  font-size: 22px !important;
+  line-height: 1 !important;
+  padding: 4px 8px !important;
+}
+#aria-ai-window #aria-ai-quota {
+  padding: 6px 10px !important;
+  font-size: 10px !important;
+  flex: 0 0 auto !important;
+}
+</style>
+
+
+<style id="aria-ai-quota-layout">
+#aria-ai-quota {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-wrap: wrap !important;
+  font-size: 10px !important;
+}
+@media(max-width:420px) {
+  #aria-ai-edit-row { flex-wrap: wrap; }
+  #aria-ai-attach, #aria-ai-edit {
+    font-size: 10px !important;
+    padding: 8px 7px !important;
+  }
+}
+</style>
+
+
+<style id="aria-ai-chat-always-available">
+#aria-ai-send:disabled {
+  opacity: 1 !important;
+  cursor: pointer !important;
+}
+</style>
+\n</body>
+</html><!-- ARIA CHAT: افزونه اشتراک‌گذاری، شمارنده دانلود و چت تعاملی -->
+<style>
+  .aria-extra-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .aria-extra-actions .btn{width:100%;cursor:pointer}
+  .aria-download-count{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:rgba(37,216,232,.07);display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .aria-download-count small{display:block;color:var(--muted);font-size:12px}
+  .aria-download-count strong{font-size:22px;color:var(--accent);direction:ltr;unicode-bidi:isolate}
+  .aria-chat-form{display:flex;gap:7px;margin-top:14px;padding:7px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:rgba(4,17,29,.92)}
+  .aria-chat-form input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#fff;padding:7px 8px;font:inherit;font-size:12px}
+  .aria-chat-form input::placeholder{color:#91a9b8}
+  .aria-chat-form button{border:0;border-radius:12px;background:linear-gradient(120deg,#0aa9bd,#286bd2);color:white;padding:8px 13px;font-size:13px;font-weight:800;cursor:pointer}
+  .aria-chat-log{max-height:180px;overflow:auto;scrollbar-width:thin;padding-inline:2px}
+  .aria-chat-log .bubble{overflow-wrap:anywhere}
+  @media(max-width:560px){.aria-extra-actions{grid-template-columns:1fr}.aria-download-count{align-items:flex-start}}
+</style>
+
+<script>
+(function(){
+  const APK_URL="https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk";
+  const SITE_URL="https://arialivechat.github.io/";
+
+  // 1) دکمه اشتراک‌گذاری و شمارنده دانلود را به کارت دانلود اضافه کن
+  const downloadCard=document.querySelector(".download-card");
+  if(downloadCard && !document.getElementById("ariaShareBtn")){
+    const actions=document.createElement("div");
+    actions.className="aria-extra-actions";
+    actions.innerHTML=
+      '<button type="button" class="btn secondary" id="ariaShareBtn">🔗 اشتراک‌گذاری سایت</button>'+
+      '<button type="button" class="btn secondary" id="ariaCopySiteBtn">📋 کپی لینک سایت</button>';
+    const copyBtn=document.getElementById("copyBtn");
+    if(copyBtn) copyBtn.insertAdjacentElement("afterend",actions);
+    else downloadCard.appendChild(actions);
+
+    const count=document.createElement("div");
+    count.className="aria-download-count";
+    count.innerHTML='<div><b>📊 تعداد دانلودهای APK</b><small id="ariaCountNote">آمار رسمی انتشار GitHub</small></div><strong id="ariaDownloadCount">—</strong>';
+    actions.insertAdjacentElement("afterend",count);
+
+    document.getElementById("ariaShareBtn").addEventListener("click",async()=>{
+      try{
+        if(navigator.share){
+          await navigator.share({title:"ARIA Chat",text:"با آریا چت همراه شو!",url:SITE_URL});
+        }else{
+          await navigator.clipboard.writeText(SITE_URL);
+          if(typeof showToast==="function") showToast("لینک سایت کپی شد.");
+          else alert("لینک سایت کپی شد.");
+        }
+      }catch(e){
+        if(e && e.name!=="AbortError"){
+          try{await navigator.clipboard.writeText(SITE_URL);alert("لینک سایت کپی شد.");}
+          catch(_){alert("لینک سایت: "+SITE_URL);}
+        }
+      }
+    });
+    document.getElementById("ariaCopySiteBtn").addEventListener("click",async()=>{
+      try{await navigator.clipboard.writeText(SITE_URL);if(typeof showToast==="function")showToast("لینک سایت کپی شد.");else alert("لینک سایت کپی شد.");}
+      catch(e){alert("لینک سایت: "+SITE_URL);}
+    });
+
+    // شمارنده از آمار رسمی GitHub Release خوانده می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+    fetch("https://api.github.com/repos/Arialivechat/arialivechat.github.io/releases/tags/v1.0.21",{
+      headers:{Accept:"application/vnd.github+json"}
+    }).then(r=>{
+      if(!r.ok) throw new Error("GitHub API unavailable");
+      return r.json();
+    }).then(data=>{
+      const apk=(data.assets||[]).find(a=>a.name==="aria-chat-1.0.21.apk");
+      if(!apk) throw new Error("APK asset not found");
+      document.getElementById("ariaDownloadCount").textContent=
+        new Intl.NumberFormat().format(apk.download_count);
+      document.getElementById("ariaCountNote").textContent=
+        "دانلودهای ثبت‌شده برای فایل نسخه 1.0.21 در GitHub";
+    }).catch(()=>{
+      document.getElementById("ariaDownloadCount").textContent="—";
+      document.getElementById("ariaCountNote").textContent="فعلاً دریافت آمار ممکن نیست؛ بعداً دوباره تلاش کنید.";
+    });
+  }
+
+  // 2) کادر پیش‌نمایش را به چت نمایشی قابل نوشتن تبدیل کن
+  const oldInput=document.querySelector(".fake-input");
+  if(oldInput && !document.getElementById("ariaDemoForm")){
+    const phoneScreen=oldInput.closest(".phone-screen");
+    const log=document.createElement("div");
+    log.className="aria-chat-log";
+    log.id="ariaDemoLog";
+    // پیام‌های نمایشی قبلی حفظ می‌شوند و پیام‌های جدید هم داخل همین بخش قرار می‌گیرند.
+    const bubbles=phoneScreen.querySelectorAll(".bubble");
+    if(bubbles.length){
+      const first=bubbles[0];
+      first.parentNode.insertBefore(log,first);
+      bubbles.forEach(b=>log.appendChild(b));
+    }
+    const form=document.createElement("form");
+    form.className="aria-chat-form";
+    form.id="ariaDemoForm";
+    form.innerHTML=
+      '<input id="ariaDemoMessage" type="text" maxlength="300" autocomplete="off" placeholder="پیام خود را بنویسید…" aria-label="پیام خود را بنویسید">'+
+      '<button type="submit" aria-label="ارسال پیام">➤</button>';
+    oldInput.replaceWith(form);
+
+    form.addEventListener("submit",event=>{
+      event.preventDefault();
+      const input=document.getElementById("ariaDemoMessage");
+      const value=input.value.trim();
+      if(!value) return;
+
+      const userBubble=document.createElement("div");
+      userBubble.className="bubble me";
+      userBubble.textContent=value;
+      log.appendChild(userBubble);
+      input.value="";
+      log.scrollTop=log.scrollHeight;
+
+      window.setTimeout(()=>{
+        const reply=document.createElement("div");
+        reply.className="bubble";
+        const lang=(document.getElementById("language")||{}).value||"fa";
+        const replies={
+          fa:"پیامت رسید! این فقط یک پیش‌نمایش نمایشی از آریا چت است 😊",
+          prs:"پیام شما رسید! این فقط یک پیش‌نمایش نمایشی آریا چت است 😊",
+          en:"Message received! This is only an interactive ARIA Chat demo 😊",
+          ar:"وصلت رسالتك! هذه مجرد معاينة تفاعلية لآريا شات 😊",
+          ru:"Сообщение получено! Это только демонстрация ARIA Chat 😊",
+          ur:"آپ کا پیغام موصول ہوا! یہ صرف ARIA Chat کا ڈیمو ہے 😊",
+          fr:"Message reçu ! Ceci est seulement une démo interactive 😊",
+          hi:"आपका संदेश मिल गया! यह केवल ARIA Chat का डेमो है 😊"
+        };
+        reply.textContent=replies[lang]||replies.fa;
+        log.appendChild(reply);
+        log.scrollTop=log.scrollHeight;
+      },650);
+    });
+  }
+})();
+</script>
+<!-- پایان افزونه ARIA CHAT --><!-- ARIA CHAT PREMIUM HYBRID DESIGN ADD-ON: futuristic + luxury + social -->
+<style>
+/* هویت بصری ترکیبی: فضایی، لوکس و اجتماعی */
+:root{
+  --aria-gold:#e9c879;
+  --aria-violet:#8c78ff;
+  --aria-mint:#63e8c2;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(140,120,255,.10),transparent 25%),
+    radial-gradient(circle at 88% 55%,rgba(233,200,121,.07),transparent 23%);
+}
+.brand-logo{filter:drop-shadow(0 0 10px rgba(37,216,232,.35)) drop-shadow(0 0 18px rgba(140,120,255,.16))}
+.btn.primary{background:linear-gradient(115deg,#5ce5e4 0%,#6aa8ff 48%,#a38aff 100%);box-shadow:0 12px 32px rgba(63,164,255,.22)}
+.card,.download-card,.news-card,.room,.webbox,details{
+  backdrop-filter:blur(16px);
+  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+}
+.card:hover,.news-card:hover,.room:hover{
+  border-color:rgba(233,200,121,.42);
+  box-shadow:0 20px 55px rgba(25,145,190,.13),0 0 24px rgba(140,120,255,.08);
+}
+section .section-head h2{letter-spacing:-.4px}
+section .section-head .eyebrow{box-shadow:0 0 22px rgba(37,216,232,.08)}
+.download-card{position:relative;overflow:hidden}
+.download-card:after{
+  content:"";position:absolute;width:190px;height:190px;left:-85px;top:-95px;
+  border-radius:50%;border:1px solid rgba(233,200,121,.25);
+  box-shadow:0 0 0 18px rgba(233,200,121,.025),0 0 0 38px rgba(140,120,255,.025);
+  pointer-events:none
+}
+/* کره زمین نورانی در پشت گوشی */
+.aria-world{
+  position:absolute;width:min(310px,78vw);aspect-ratio:1;border-radius:50%;
+  left:50%;top:50%;transform:translate(-50%,-50%);
+  background:
+   radial-gradient(ellipse at 32% 28%,rgba(255,255,255,.85),transparent 3%),
+   radial-gradient(ellipse at 35% 35%,rgba(75,222,239,.95),transparent 23%),
+   radial-gradient(ellipse at 65% 62%,rgba(93,115,255,.9),transparent 33%),
+   radial-gradient(circle at 50% 50%,#123c65 0%,#091d39 57%,#050e20 72%);
+  border:1px solid rgba(111,224,255,.55);
+  box-shadow:inset -22px -18px 38px rgba(0,0,0,.62),inset 12px 8px 28px rgba(111,224,255,.22),0 0 35px rgba(37,216,232,.32),0 0 95px rgba(88,113,255,.22);
+  opacity:.88;pointer-events:none;animation:ariaWorldFloat 8s ease-in-out infinite;
+}
+.aria-world:before,.aria-world:after{
+  content:"";position:absolute;inset:9%;border-radius:50%;border:1px solid rgba(112,225,255,.3);
+}
+.aria-world:before{transform:rotate(-25deg) scaleX(.42);box-shadow:0 0 18px rgba(37,216,232,.12)}
+.aria-world:after{inset:23% -8%;transform:rotate(-24deg);border-color:rgba(233,200,121,.4);border-left-color:transparent;border-right-color:transparent}
+.aria-world-grid{
+  position:absolute;inset:0;border-radius:50%;
+  background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(111,224,255,.10) 28px 29px);
+  mask-image:radial-gradient(circle,#000 58%,transparent 73%);
+}
+.aria-orbit{
+  position:absolute;width:125%;height:34%;left:-12.5%;top:33%;
+  border:1px solid rgba(233,200,121,.65);border-radius:50%;transform:rotate(-27deg);
+  box-shadow:0 0 13px rgba(233,200,121,.16)
+}
+.aria-orbit:after{
+  content:"";position:absolute;width:9px;height:9px;right:13%;top:9%;
+  border-radius:50%;background:#ffe5a0;box-shadow:0 0 13px #ffe5a0,0 0 26px #e9c879
+}
+.visual{isolation:isolate}
+.visual>.orb{z-index:-1}
+.aria-world{z-index:-1}
+.phone{z-index:2;backdrop-filter:blur(8px);border-color:rgba(122,225,255,.42);box-shadow:0 35px 90px rgba(0,0,0,.48),0 0 35px rgba(37,216,232,.14)}
+.floating-tag{z-index:3}
+.aria-social-chip{
+ position:absolute;z-index:4;padding:8px 12px;border:1px solid rgba(150,220,245,.25);
+ background:rgba(9,28,47,.78);color:#eafaff;border-radius:14px;
+ box-shadow:0 12px 35px rgba(0,0,0,.24);backdrop-filter:blur(15px);
+ font-size:11px;font-weight:700;animation:ariaChipFloat 5s ease-in-out infinite
+}
+.aria-social-chip.one{left:0;top:23%;color:#78e8d0}
+.aria-social-chip.two{right:0;bottom:22%;color:#f2d58f;animation-delay:-2.2s}
+.aria-social-chip.three{right:4%;top:8%;color:#b9aaff;animation-delay:-1s}
+@keyframes ariaWorldFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes ariaChipFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+body.light .aria-social-chip{background:rgba(255,255,255,.86);color:#17334b;border-color:rgba(30,90,120,.18)}
+body.light .aria-world{opacity:.55}
+@media(max-width:850px){
+ .aria-world{width:min(270px,75vw)}
+ .aria-social-chip{font-size:10px;padding:7px 9px}
+ .aria-social-chip.one{left:-3%;top:18%}
+ .aria-social-chip.two{right:-2%;bottom:16%}
+}
+@media(prefers-reduced-motion:reduce){
+ .aria-world,.aria-social-chip{animation:none!important}
+}
+</style>
+<script>
+(function(){
+  const visual=document.querySelector(".hero .visual");
+  if(visual && !visual.querySelector(".aria-world")){
+    const globe=document.createElement("div");
+    globe.className="aria-world";
+    globe.setAttribute("aria-hidden","true");
+    globe.innerHTML='<div class="aria-world-grid"></div><div class="aria-orbit"></div>';
+    visual.prepend(globe);
+
+    [
+      {cls:"one",text:"🌐 ارتباط جهانی"},
+      {cls:"two",text:"💎 تجربه‌ای ویژه"},
+      {cls:"three",text:"✨ ARIA COMMUNITY"}
+    ].forEach(item=>{
+      const chip=document.createElement("div");
+      chip.className="aria-social-chip "+item.cls;
+      chip.textContent=item.text;
+      visual.appendChild(chip);
+    });
+  }
+})();
+</script>
+<!-- پایان افزونه طراحی ترکیبی ARIA CHAT -->
+
+<style>
+a[href*="github.com"] {
+  display: revert !important;
+}
+</style>
+
+<script>
+document.querySelectorAll("footer a").forEach(link => {
+  if (link.textContent.trim().toLowerCase() === "github") {
+    link.style.display = "none";
+  }
+});
+</script>
+
+
+
+<!-- ================= ARIA AI COMPLETE VERSION ================= -->
+
+<style>
+#aria-ai-app {
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff;
+  z-index: 99999;
+}
+
+#aria-ai-launcher {
+  position: fixed;
+  bottom: 20px;
+  left: 18px;
+  width: 58px;
+  height: 58px;
+  border: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#00c6ff,#087eaa);
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 25px #0007;
+  z-index: 99999;
+}
+
+#aria-ai-window {
+  display: none;
+  position: fixed;
+  bottom: 90px;
+  left: 12px;
+  width: min(390px, calc(100vw - 24px));
+  height: min(590px, calc(100dvh - 115px));
+  background: #101c2c;
+  border: 1px solid #30445e;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 45px #0009;
+  z-index: 99999;
+  flex-direction: column;
+}
+
+#aria-ai-window.open {
+  display: flex;
+}
+
+#aria-ai-header {
+  background: linear-gradient(120deg,#075985,#087eaa);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#aria-ai-header strong {
+  font-size: 16px;
+}
+
+#aria-ai-header small {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  opacity: .8;
+}
+
+#aria-ai-close {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#aria-ai-quota {
+  padding: 9px 12px;
+  background: #17283c;
+  color: #a9c7dc;
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+#aria-ai-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  scroll-behavior: smooth;
+}
+
+.aria-ai-bubble {
+  max-width: 88%;
+  padding: 11px 13px;
+  border-radius: 13px;
+  font-size: 13px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.aria-ai-bot {
+  align-self: flex-start;
+  background: #20344c;
+  border-bottom-left-radius: 4px;
+}
+
+.aria-ai-user {
+  align-self: flex-end;
+  background: #087eaa;
+  border-bottom-right-radius: 4px;
+}
+
+.aria-ai-image-result {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin-top: 8px;
+}
+
+.aria-ai-download {
+  display: block;
+  margin-top: 9px;
+  background: #087eaa;
+  color: white;
+  padding: 9px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+#aria-ai-status {
+  min-height: 17px;
+  padding: 3px 12px;
+  color: #8eb6cb;
+  font-size: 10px;
+  background: #101c2c;
+}
+
+#aria-ai-controls {
+  padding: 10px;
+  background: #17283c;
+  border-top: 1px solid #30445e;
+}
+
+#aria-ai-input-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+#aria-ai-input {
+  flex: 1;
+  min-width: 0;
+  height: 43px;
+  max-height: 110px;
+  resize: none;
+  border: 1px solid #405875;
+  border-radius: 11px;
+  padding: 11px;
+  background: #101c2c;
+  color: white;
+  outline: none;
+  font: 13px Tahoma;
+  box-sizing: border-box;
+}
+
+#aria-ai-input:focus {
+  border-color: #00b8ed;
+}
+
+.aria-ai-action {
+  border: 0;
+  border-radius: 10px;
+  height: 43px;
+  min-width: 43px;
+  padding: 0 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+#aria-ai-send {
+  background: #087eaa;
+}
+
+#aria-ai-image {
+  background: #6845a5;
+}
+
+.aria-ai-action:disabled {
+  opacity: .5;
+  cursor: wait;
+}
+
+#aria-ai-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 9px;
+  gap: 8px;
+}
+
+#aria-ai-clear {
+  background: transparent;
+  border: 0;
+  color: #a8c0d5;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+#aria-ai-download-app {
+  color: #62d5ff;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+#aria-ai-edit-preview {
+  display: none;
+  align-items: center;
+  gap: 9px;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #405875;
+  border-radius: 10px;
+  background: #101c2c;
+}
+#aria-ai-edit-preview.visible { display: flex; }
+#aria-ai-edit-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+#aria-ai-edit-name {
+  flex: 1;
+  min-width: 0;
+  color: #d7e8f5;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+#aria-ai-edit-remove {
+  border: 0;
+  color: #ffb4b4;
+  background: transparent;
+  font-size: 19px;
+  padding: 4px 8px;
+}
+#aria-ai-edit-row {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+#aria-ai-attach, #aria-ai-edit {
+  border: 1px solid #405875;
+  border-radius: 9px;
+  padding: 8px 11px;
+  color: white;
+  background: #263d58;
+  font: 11px Tahoma;
+  cursor: pointer;
+}
+#aria-ai-edit {
+  flex: 1;
+  background: #246b65;
+}
+#aria-ai-video {
+  border: 1px solid #405875;
+  border-radius: 9px;
+  padding: 8px 10px;
+  color: white;
+  background: #77512b;
+  font: 11px Tahoma;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#aria-ai-edit:disabled, #aria-ai-attach:disabled {
+  opacity: .5;
+  cursor: wait;
+}
+#aria-ai-file { display: none; }
+
+@media(max-width:600px) {
+  #aria-ai-window {
+    left: 8px;
+    bottom: 82px;
+    width: calc(100vw - 16px);
+    height: min(650px, calc(100dvh - 100px));
+  }
+}
+</style>
+
+<div id="aria-ai-app">
+
+  <button id="aria-ai-launcher" aria-label="باز کردن ARIA AI">
+    ✨
+  </button>
+
+  <section id="aria-ai-window">
+
+    <header id="aria-ai-header">
+      <div>
+        <strong>✨ ARIA AI</strong>
+        <small>دستیار هوشمند آریا</small>
+      </div>
+      <button id="aria-ai-close" aria-label="بستن">×</button>
+    </header>
+
+    <div id="aria-ai-quota">
+      <span id="aria-ai-message-quota">گفتگو: نامحدود</span>
+      <span id="aria-ai-image-quota">تصویر: ۱۰</span>
+    </div>
+
+    <div id="aria-ai-messages">
+      <div class="aria-ai-bubble aria-ai-bot">
+        سلام! 👋 من ARIA AI هستم.
+
+        می‌تونم به سؤالاتت جواب بدم، متن بنویسم، ترجمه کنم، برنامه‌نویسی کنم و برات تصویر بسازم.
+
+        چطور می‌تونم کمکت کنم؟
+      </div>
+    </div>
+
+    <div id="aria-ai-status">● آماده پاسخگویی</div>
+
+    <div id="aria-ai-controls">
+
+      <div id="aria-ai-edit-preview">
+        <img id="aria-ai-edit-thumb" alt="پیش‌نمایش تصویر انتخاب‌شده">
+        <span id="aria-ai-edit-name"></span>
+        <button id="aria-ai-edit-remove" type="button" aria-label="حذف تصویر">×</button>
+      </div>
+
+      <input id="aria-ai-file" type="file" accept="image/*">
+
+      <div id="aria-ai-edit-row">
+        <button id="aria-ai-attach" type="button">📎 انتخاب عکس</button>
+        <button id="aria-ai-edit" type="button" disabled>✨ ویرایش عکس با هوش مصنوعی</button>
+      </div>
+
+      <div id="aria-ai-input-row">
+        <textarea
+          id="aria-ai-input"
+          placeholder="پیام یا توضیح تصویرت رو بنویس..."
+          rows="1"
+        ></textarea>
+
+        <button id="aria-ai-send" class="aria-ai-action">
+          ➤
+        </button>
+
+        <button id="aria-ai-image" class="aria-ai-action">
+          🎨
+        </button>
+      </div>
+
+      <div id="aria-ai-footer">
+        <button id="aria-ai-clear">پاک کردن گفتگوی نمایشی</button>
+        <a
+          id="aria-ai-download-app"
+          href="https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk"
+          target="_blank"
+          rel="noopener"
+        >⬇ دانلود ARIA Chat</a>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+
+"use strict";
+
+/* آدرس موتور هوش مصنوعی */
+const API_BASE =
+  "https://aria-ai-engine.arialivechat.workers.dev";
+
+const CHAT_URL = API_BASE + "/chat";
+const IMAGE_URL = API_BASE + "/image";
+const EDIT_IMAGE_URL = API_BASE + "/edit-image";
+
+const APK_URL =
+  "https://github.com/Arialivechat/arialivechat.github.io/releases/download/v1.0.21/aria-chat-1.0.21.apk";
+
+/* عناصر صفحه */
+const $ = id => document.getElementById(id);
+
+const launcher = $("aria-ai-launcher");
+const windowBox = $("aria-ai-window");
+const messagesBox = $("aria-ai-messages");
+const input = $("aria-ai-input");
+const sendButton = $("aria-ai-send");
+const imageButton = $("aria-ai-image");
+const statusBox = $("aria-ai-status");
+
+if (!launcher || !windowBox || !messagesBox || !input) {
+  console.error("ARIA AI: عناصر صفحه پیدا نشدند.");
+  return;
+}
+
+/* شناسه کاربر و گفتگو */
+function makeId(){
+  if(window.crypto && crypto.randomUUID){
+    return crypto.randomUUID();
+  }
+
+  return "aria-" + Date.now() + "-" +
+    Math.random().toString(36).slice(2);
+}
+
+function loadIdentity(){
+  try {
+    let identity = JSON.parse(
+      localStorage.getItem("aria_ai_identity") || "null"
+    );
+
+    if(
+      !identity ||
+      !identity.user_id ||
+      !identity.conversation_id
+    ){
+      identity = {
+        user_id: makeId(),
+        conversation_id: makeId()
+      };
+
+      localStorage.setItem(
+        "aria_ai_identity",
+        JSON.stringify(identity)
+      );
+    }
+
+    return identity;
+
+  } catch(e) {
+    return {
+      user_id: makeId(),
+      conversation_id: makeId()
+    };
+  }
+}
+
+const identity = loadIdentity();
+
+/* سهمیه‌های نمایشی روزانه
+   توجه: این شمارنده‌ها فقط در مرورگر ذخیره می‌شوند و کنترل امنیتی سمت سرور نیستند. */
+function todayKey(){
+  const d = new Date();
+  return d.getFullYear() + "-" +
+    (d.getMonth()+1) + "-" +
+    d.getDate();
+}
+
+function loadQuota(){
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem("aria_ai_quota_v2") || "null"
+    );
+
+    if(saved && saved.day === todayKey()){
+      return {
+        day: todayKey(),
+        messages: Infinity,
+        images: Number.isFinite(saved.images) ? saved.images : 10
+      };
+    }
+  } catch(e){}
+
+  return {
+    day: todayKey(),
+    messages: Infinity,
+    images: 10
+  };
+}
+
+let quota = loadQuota();
+
+function saveQuota(){
+  localStorage.setItem(
+    "aria_ai_quota_v2",
+    JSON.stringify({
+      day: quota.day,
+      images: quota.images,
+    })
+  );
+  updateQuota();
+}
+
+function updateQuota(){
+  $("aria-ai-message-quota").textContent = "چت: بدون محدودیت";
+  $("aria-ai-image-quota").textContent =
+    "تصویر: " + quota.images;
+}
+
+updateQuota();
+
+/* تاریخچه محلی */
+let history = [];
+
+try {
+  history = JSON.parse(
+    localStorage.getItem("aria_ai_history") || "[]"
+  );
+
+  if(!Array.isArray(history)) history = [];
+} catch(e) {
+  history = [];
+}
+
+history = history.filter(m =>
+  m &&
+  (m.role === "user" || m.role === "assistant") &&
+  typeof m.content === "string"
+).slice(-10);
+
+function saveHistory(){
+  localStorage.setItem(
+    "aria_ai_history",
+    JSON.stringify(history.slice(-10))
+  );
+}
+
+function scrollBottom(){
+  messagesBox.scrollTop = messagesBox.scrollHeight;
+}
+
+function addMessage(text, type){
+  const bubble = document.createElement("div");
+
+  bubble.className =
+    "aria-ai-bubble " +
+    (type === "user" ? "aria-ai-user" : "aria-ai-bot");
+
+  bubble.textContent = text;
+
+  messagesBox.appendChild(bubble);
+  scrollBottom();
+
+  return bubble;
+}
+
+/* نمایش تاریخچه */
+if(history.length){
+  messagesBox.innerHTML = "";
+
+  history.forEach(m => {
+    addMessage(
+      m.content,
+      m.role === "user" ? "user" : "bot"
+    );
+  });
+}
+
+/* باز و بسته کردن پنجره */
+launcher.addEventListener("click",()=>{
+  windowBox.classList.toggle("open");
+});
+
+$("aria-ai-close").addEventListener("click",()=>{
+  windowBox.classList.remove("open");
+});
+
+/* وضعیت مشغول بودن */
+let busy = false;
+
+function setBusy(value){
+  /* مشغول بودن فقط عملیات رسانه‌ای را کنترل می‌کند؛ چت همیشه قابل استفاده می‌ماند. */
+  busy = value;
+  sendButton.disabled = false;
+  imageButton.disabled = value;
+  attachButton.disabled = value;
+  editButton.disabled = value || !selectedEditImage;
+}
+
+/* انتخاب و آماده‌سازی عکس برای ویرایش */
+let selectedEditImage = null;
+let selectedEditObjectUrl = null;
+
+function clearEditImage(){
+  selectedEditImage = null;
+  fileInput.value = "";
+  if(selectedEditObjectUrl){
+    URL.revokeObjectURL(selectedEditObjectUrl);
+    selectedEditObjectUrl = null;
+  }
+  editThumb.removeAttribute("src");
+  editName.textContent = "";
+  editPreview.classList.remove("visible");
+  editButton.disabled = true;
+}
+
+attachButton.addEventListener("click",()=>{
+  if(!busy) fileInput.click();
+});
+
+editRemove.addEventListener("click",clearEditImage);
+
+fileInput.addEventListener("change",()=>{
+  const file = fileInput.files && fileInput.files[0];
+  if(!file) return;
+
+  if(!file.type.startsWith("image/")){
+    addMessage("لطفاً یک فایل تصویری معتبر انتخاب کن.","bot");
+    clearEditImage();
+    return;
+  }
+  if(file.size > 12 * 1024 * 1024){
+    addMessage("حجم عکس بیشتر از ۱۲ مگابایت است. لطفاً عکس کوچک‌تری انتخاب کن.","bot");
+    clearEditImage();
+    return;
+  }
+
+  clearEditImage();
+  selectedEditImage = file;
+  selectedEditObjectUrl = URL.createObjectURL(file);
+  editThumb.src = selectedEditObjectUrl;
+  editName.textContent = file.name;
+  editPreview.classList.add("visible");
+  editButton.disabled = busy;
+  statusBox.textContent = "● عکس انتخاب شد؛ دستور ویرایش را بنویس";
+});
+
+function imageFileToDataUrl(file){
+  return new Promise((resolve,reject)=>{
+    const image = new Image();
+    const objectUrl = URL.createObjectURL(file);
+    image.onload = ()=>{
+      try{
+        const maxSide = 512;
+        const scale = Math.min(1,maxSide / Math.max(image.naturalWidth,image.naturalHeight));
+        const width = Math.max(1,Math.round(image.naturalWidth * scale));
+        const height = Math.max(1,Math.round(image.naturalHeight * scale));
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        const context = canvas.getContext("2d");
+        context.drawImage(image,0,0,width,height);
+        const dataUrl = canvas.toDataURL("image/jpeg",0.82);
+        URL.revokeObjectURL(objectUrl);
+        resolve(dataUrl);
+      }catch(error){
+        URL.revokeObjectURL(objectUrl);
+        reject(error);
+      }
+    };
+    image.onerror = ()=>{
+      URL.revokeObjectURL(objectUrl);
+      reject(new Error("خواندن عکس انتخاب‌شده ممکن نشد."));
+    };
+    image.src = objectUrl;
+  });
+}
+
+editButton.addEventListener("click",async()=>{
+  const prompt = input.value.trim();
+  if(!selectedEditImage){
+    addMessage("ابتدا عکسی را انتخاب کن.","bot");
+    return;
+  }
+  if(!prompt){
+    addMessage("بنویس چه تغییری در عکس می‌خواهی؛ مثلاً پس‌زمینه را عوض کن یا نور عکس را بهتر کن.","bot");
+    input.focus();
+    return;
+  }
+  if(busy) return;
+  if(quota.images <= 0){
+    addMessage("سهمیه تصویر امروزت تمام شده است.","bot");
+    return;
+  }
+
+  setBusy(true);
+  input.value = "";
+  input.style.height = "43px";
+  addMessage("📎 عکس برای ویرایش انتخاب شد. دستور: " + prompt,"user");
+  const waiting = addMessage("در حال ویرایش عکس با هوش مصنوعی... لطفاً صبر کن.","bot");
+  statusBox.textContent = "● در حال ویرایش تصویر";
+
+  try{
+    const imageData = await imageFileToDataUrl(selectedEditImage);
+    const response = await fetch(EDIT_IMAGE_URL,{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({prompt:prompt,image:imageData})
+    });
+    let data;
+    try{ data = await response.json(); }
+    catch(e){ throw new Error("پاسخ سرور قابل خواندن نیست."); }
+
+    if(!response.ok || !data.success){
+      throw new Error(data.error || "ویرایش تصویر ناموفق بود.");
+    }
+    if(typeof data.image !== "string" || !data.image.startsWith("data:image/")){
+      throw new Error("تصویر ویرایش‌شده معتبر دریافت نشد.");
+    }
+
+    waiting.remove();
+    const result = document.createElement("div");
+    result.className = "aria-ai-bubble aria-ai-bot";
+    result.style.maxWidth = "96%";
+    const image = document.createElement("img");
+    image.className = "aria-ai-image-result";
+    image.src = data.image;
+    image.alt = "تصویر ویرایش‌شده توسط ARIA AI";
+    const download = document.createElement("a");
+    download.className = "aria-ai-download";
+    download.href = data.image;
+    download.download = "aria-ai-edited-image.jpg";
+    download.textContent = "⬇ دانلود تصویر ویرایش‌شده";
+    result.appendChild(image);
+    result.appendChild(download);
+    messagesBox.appendChild(result);
+
+    quota.images = Math.max(0,quota.images-1);
+    saveQuota();
+    clearEditImage();
+    statusBox.textContent = "● ویرایش تصویر انجام شد";
+  }catch(error){
+    waiting.textContent = "خطا در ویرایش عکس: " + (error.message || "اتصال برقرار نشد.");
+    statusBox.textContent = "● خطا در ویرایش تصویر";
+    console.error("ARIA EDIT IMAGE ERROR:",error);
+  }finally{
+    setBusy(false);
+    scrollBottom();
+  }
+});
+
+/* ارسال پیام به موتور چت */
+async function sendMessage(){
+
+  const text = input.value.trim();
+
+  if(!text) return;
+
+  input.value = "";
+  input.style.height = "43px";
+
+  addMessage(text,"user");
+
+  const waiting = addMessage(
+    "در حال فکر کردن... ⏳",
+    "bot"
+  );
+
+  statusBox.textContent = "● در حال اتصال به ARIA AI";
+
+  const nextHistory = [
+    ...history,
+    {role:"user",content:text}
+  ].slice(-10);
+
+  try {
+
+    const response = await fetch(CHAT_URL,{
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify({
+        messages:nextHistory,
+        user_id:identity.user_id,
+        conversation_id:identity.conversation_id
+      })
+    });
+
+    let data;
+
+    try {
+      data = await response.json();
+    } catch(e) {
+      throw new Error("پاسخ سرور قابل خواندن نیست.");
+    }
+
+    if(!response.ok){
+      throw new Error(
+        data.error || "خطای ارتباط با سرور"
+      );
+    }
+
+    const answer =
+      data.reply ||
+      data.response ||
+      data.content ||
+      data.answer ||
+      data.message ||
+      (data.result && data.result.response) ||
+      (data.choices &&
+        data.choices[0] &&
+        data.choices[0].message &&
+        data.choices[0].message.content);
+
+    if(typeof answer !== "string" || !answer.trim()){
+      throw new Error(
+        data.error || "پاسخ متنی از موتور دریافت نشد."
+      );
+    }
+
+    waiting.remove();
+
+    addMessage(answer,"bot");
+
+    history = [
+      ...nextHistory,
+      {role:"assistant",content:answer}
+    ].slice(-10);
+
+    saveHistory();
+
+    statusBox.textContent = "● پاسخ دریافت شد";
+
+  } catch(error) {
+
+    waiting.textContent =
+      "متأسفانه خطایی رخ داد: " +
+      (error.message || "اتصال برقرار نشد.");
+
+    statusBox.textContent = "● خطا در ارتباط";
+
+    console.error("ARIA CHAT ERROR:",error);
+
+  } finally {
+
+    scrollBottom();
+
+  }
+}
+
+/* دکمه ارسال */
+sendButton.addEventListener("click",sendMessage);
+
+input.addEventListener("keydown",event=>{
+  if(
+    event.key === "Enter" &&
+    !event.shiftKey
+  ){
+    event.preventDefault();
+    sendMessage();
+  }
+});
+
+/* تنظیم خودکار ارتفاع متن */
+input.addEventListener("input",()=>{
+  input.style.height = "43px";
+  input.style.height =
+    Math.min(input.scrollHeight,110) + "px";
+});
+
+/* تولید واقعی تصویر با FLUX */
+imageButton.addEventListener("click",async()=>{
+
+  const prompt = input.value.trim();
+
+  if(!prompt){
+    addMessage(
+      "ابتدا توضیح تصویری را که می‌خواهی بسازم بنویس. 🎨",
+      "bot"
+    );
+    input.focus();
+    return;
+  }
+
+  if(busy) return;
+
+  if(quota.images <= 0){
+    addMessage(
+      "سهمیه ساخت تصویر امروزت تمام شده است.",
+      "bot"
+    );
+    return;
+  }
+
+  setBusy(true);
+
+  input.value = "";
+  input.style.height = "43px";
+
+  addMessage(
+    "🎨 درخواست ساخت تصویر: " + prompt,
+    "user"
+  );
+
+  const waiting = addMessage(
+    "در حال ساخت تصویر با هوش مصنوعی FLUX... لطفاً صبر کن.",
+    "bot"
+  );
+
+  statusBox.textContent = "● در حال ساخت تصویر";
+
+  try {
+
+    const response = await fetch(IMAGE_URL,{
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json"
+      },
+      body:JSON.stringify({
+        prompt:prompt
+      })
+    });
+
+    let data;
+
+    try {
+      data = await response.json();
+    } catch(e) {
+      throw new Error("پاسخ سرور قابل خواندن نیست.");
+    }
+
+    if(!response.ok || !data.success){
+      throw new Error(
+        data.error || "تولید تصویر ناموفق بود."
+      );
+    }
+
+    if(
+      typeof data.image !== "string" ||
+      !data.image.startsWith("data:image/")
+    ){
+      throw new Error("تصویر معتبر دریافت نشد.");
+    }
+
+    waiting.remove();
+
+    const result = document.createElement("div");
+    result.className =
+      "aria-ai-bubble aria-ai-bot";
+    result.style.maxWidth = "96%";
+
+    const image = document.createElement("img");
+    image.className = "aria-ai-image-result";
+    image.src = data.image;
+    image.alt = prompt;
+
+    const download = document.createElement("a");
+    download.className = "aria-ai-download";
+    download.href = data.image;
+    download.download = "aria-ai-image.jpg";
+    download.textContent = "⬇ دانلود تصویر";
+
+    result.appendChild(image);
+    result.appendChild(download);
+
+    messagesBox.appendChild(result);
+
+    quota.images = Math.max(0,quota.images-1);
+    saveQuota();
+
+    statusBox.textContent = "● تصویر ساخته شد";
+
+  } catch(error) {
+
+    waiting.textContent =
+      "خطا در ساخت تصویر: " +
+      (error.message || "اتصال برقرار نشد.");
+
+    statusBox.textContent =
+      "● خطا در موتور تصویر";
+
+    console.error("ARIA IMAGE ERROR:",error);
+
+  } finally {
+
+    setBusy(false);
+    scrollBottom();
+
+  }
+
+});
+
+/* پاک کردن گفتگوی نمایشی و تاریخچه محلی */
+$("aria-ai-clear").addEventListener("click",()=>{
+
+  if(!confirm("گفتگوی ذخیره‌شده روی این دستگاه پاک شود؟")){
+    return;
+  }
+
+  history = [];
+  saveHistory();
+
+  messagesBox.innerHTML = "";
+
+  addMessage(
+    "گفتگو پاک شد. 👋 چطور می‌تونم کمکت کنم؟",
+    "bot"
+  );
+
+  statusBox.textContent = "● آماده پاسخگویی";
+
+});
+
+/* کنترل خطاهای عمومی */
+window.addEventListener("online",()=>{
+  statusBox.textContent = "● اتصال اینترنت برقرار است";
+});
+
+window.addEventListener("offline",()=>{
+  statusBox.textContent = "● اینترنت قطع است";
+});
+
+})();
+</script>
+
+<!-- ================= END ARIA AI ================= -->
